@@ -3,18 +3,18 @@
     <ul>
        <h5>Voorfase</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Inleiding">Plan van aanpak</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Inleiding">Inleiding</a></li>
        </ul>
     </ul>
     <ul>
        <h5>Hoofdfase</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/HomeCube/wiki/Netbeheerder">Interview netbeheerder</a></li>
-          <li><a href="https://github.com/Mikakaak/HomeCube/wiki/Installateur">Interview installateur</a></li>
-          <li><a href="https://github.com/Mikakaak/HomeCube/wiki/Huizenbezitter/">Interview huizenbezitter</a></li>
-          <li><a href="https://github.com/Mikakaak/HomeCube/wiki/Verzekeraar">Interview verzekeraar</a></li>
-          <li><a href="https://github.com/Mikakaak/HomeCube/wiki/Brandweer">Interview brandweer</a></li>
-          <li><a href="https://github.com/Mikakaak/HomeCube/wiki/Rapport">Rapport</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Netbeheerder">Smart Start</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Installateur">Smart Technology</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Huizenbezitter/">55555</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Verzekeraar">555555</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Brandweer">555555</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Rapport">55555</a></li>
        </ul>
     </ul>
     <ul>
@@ -26,13 +26,13 @@
     <ul>
        <h5>Mika Kaak</h5>
        <ul>
-          <li><a href="https://github.com/thomasdewinkel/HomeCube/wiki/MikaKaak">Projectportfolio</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">Projectportfolio</a></li>
        </ul>
     </ul>
     <ul>
        <h5>Mikakaak</h5>
        <ul>
-          <li><a href="https://github.com/thomasdewinkel/HomeCube/wiki/ThomasDeWinkel">Projectportfolio</a></li>       </ul>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/ThomasDeWinkel">Projectportfolio</a></li>       </ul>
     </ul>
 </li>
 </ul>
