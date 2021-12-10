@@ -9,10 +9,10 @@
     <ul>
        <h5>Hoofdfase</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Netbeheerder">Smart Start</a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Installateur">Smart Technology</a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Huizenbezitter/">55555</a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Verzekeraar">555555</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Persoonlijke Journey">Persoonlijke journey</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Start">Smart Start</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Technology">Smart Technology</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Verzekeraar"></a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Brandweer">555555</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Rapport">55555</a></li>
        </ul>
