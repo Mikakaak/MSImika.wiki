@@ -20,19 +20,19 @@
     <ul>
        <h5>Eindfase</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Overdracht">Overdrachtsdocument</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Foto Galerij">Foto Galerij</a></li>
        </ul>
     </ul>
     <ul>
        <h5>Mika Kaak</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">Projectportfolio</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">afsluiting</a></li>
        </ul>
     </ul>
     <ul>
        <h5>Mikakaak</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/ThomasDeWinkel">Projectportfolio</a></li>       </ul>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Mikakaak">Afsluiting</a></li>       </ul>
     </ul>
 </li>
 </ul>
