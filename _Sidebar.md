@@ -12,9 +12,9 @@
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Persoonlijke Journey">Persoonlijke journey</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Start">Smart Start</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Technology">Smart Technology</a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Verzekeraar"></a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Brandweer">555555</a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Rapport">55555</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Business">Smart Business</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Project">Smart Project</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Connection">Smart Connection</a></li>
        </ul>
     </ul>
     <ul>
