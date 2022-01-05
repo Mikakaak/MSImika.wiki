@@ -24,7 +24,7 @@
        </ul>
     </ul>
     <ul>
-       <h5>Mika Kaak</h5>
+       <h5>A</h5>
        <ul>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">afsluiting</a></li>
        </ul>
