@@ -1,13 +1,13 @@
 <ul>
   <li><a href="https://github.com/Mikakaak/MSImika/wiki">Home</a>
     <ul>
-       <h5>Voorfase</h5>
+       <h5>Start</h5>
        <ul>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Inleiding">Inleiding</a></li>
        </ul>
     </ul>
     <ul>
-       <h5>Hoofdfase</h5>
+       <h5>Vakken</h5>
        <ul>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Persoonlijke Journey">Persoonlijke journey</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Start">Smart Start</a></li>
@@ -18,7 +18,7 @@
        </ul>
     </ul>
     <ul>
-       <h5>Eindfase</h5>
+       <h5>Foto's</h5>
        <ul>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Foto Galerij">Foto Galerij</a></li>
        </ul>
