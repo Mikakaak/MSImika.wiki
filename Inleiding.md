@@ -1,3 +1,3 @@
 ### Welkom op mijn Smart Industry pagina!
 
-Op deze website vertel ik je alles over wat ik leer en doe tijdens mijn minor. Hierbij licht ik ook toe wat mijn kijk daar op is. 
+Op deze website vertel ik je alles over wat ik leer en maak tijdens mijn minor. Hierbij licht ik ook toe wat mijn kijk hier op is. Ik hoop tijdens deze minor veel kennis op te doen over mechanisering en met name het slimmer maken van Productieprocessen. Bij de opleiding ondernemerschap & Retail management wordt praktisch denken gestimuleerd. Mijn kijk en mening zal dan ook vaak vanuit een praktisch perspectief zijn.
