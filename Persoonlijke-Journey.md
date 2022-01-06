@@ -1,3 +1,3 @@
 ### Start van mijn Journey
 
-Op deze pagina wil ik graag mijn smart journey bijhouden. bij de start van de minor was ik al bekend met de customer journey; waar de smart journey op is gebaseerd. 
+Op deze pagina wil ik graag mijn smart journey bijhouden. De smart journey is een opdracht om uit te voeren tijdens de gehele minor. De opdracht houdt in dat je tijdens je minor reflecteert op de punten die voorbijkomen in de customur journey.  bij de start van de minor was ik al bekend met de customer journey; waar de smart journey op is gebaseerd. Dit zorgt ervoor dat ik het niet alleen als een marketing tool meer gebruik.
