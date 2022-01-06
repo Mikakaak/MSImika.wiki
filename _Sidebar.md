@@ -30,9 +30,4 @@
        </ul>
     </ul>
     <ul>
-       <h5>Mikakaak</h5>
-       <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Mikakaak">Afsluiting</a></li>       </ul>
-    </ul>
-</li>
-</ul>
+ 
