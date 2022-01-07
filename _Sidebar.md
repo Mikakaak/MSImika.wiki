@@ -24,9 +24,9 @@
        </ul>
     </ul>
     <ul>
-       <h5>Dankwoord</h5>
+       <h5>Afsluiting</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">afsluiting</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">Dankwoord</a></li>
        </ul>
     </ul>
     <ul>
