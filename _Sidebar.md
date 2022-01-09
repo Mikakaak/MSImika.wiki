@@ -15,6 +15,7 @@
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Business">Smart Business</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Project">Smart Project</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Connection">Smart Connection</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Research">Smart Research</a></li>
        </ul>
     </ul>
     <ul>
