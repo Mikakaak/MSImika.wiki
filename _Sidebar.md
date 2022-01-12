@@ -21,11 +21,11 @@
     <ul>
        <h5>Foto's</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Foto Galerij">Foto Galerij</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Foto Galerij">Competenties</a></li>
        </ul>
     </ul>
     <ul>
-       <h5>Afsluiting</h5>
+       <h5>Competenties</h5>
        <ul>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/MikaKaak">Dankwoord</a></li>
        </ul>
