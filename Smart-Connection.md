@@ -16,7 +16,9 @@ Tijdens onze opdracht voor Impact IOT Solutions hebben we met onze projectgroep 
 
 Machine learning draait om het zelfleren van computers door verbanden te leggen en algoritmes te maken. De meest interessante toepassing van machine learning vind ik die op de financiële markten. Dit kan zowel op de de cryptomarkt, aandelenmarkt als alle andere markten. Met machine learning kunnen veel data worden geanalyseerd en hier ook verbanden in worden uit worden getrokken. Dit kan je als belegger een kennis voorsprong geven.
 
-Naast deze kennis voorsprong kan je nog veel verder gaan met machine learning. Zo kan je er zelfs voor kiezen om jouw vermogen doormiddel van machine learning te laten belleggen zonder hier zelf eerst een goedkeuring voor te geven. Hierdoor kan met jouw vermogen worden gehandeld op basis van nieuwsberichten die jouw algoritme al heeft gelezen voordat ook maar één persoon op de wereld te tijd gehad om hierop te reageren of te handelen. Deze tijdswinst lijkt minimaal maar op financiële markten gaat het om secondes en soms nog wel minder.
+Naast deze kennis voorsprong kan je nog veel verder gaan met machine learning. Zo kan je er zelfs voor kiezen om jouw vermogen doormiddel van machine learning te laten belleggen zonder hier zelf eerst een goedkeuring voor te geven. Hierdoor kan met jouw vermogen worden gehandeld op basis van nieuwsberichten die jouw algoritme al heeft gelezen voordat ook maar één persoon op de wereld te tijd gehad om hierop te reageren of te handelen. Deze tijdswinst lijkt minimaal maar op financiële markten gaat het om secondes en soms nog wel minder. 
+
+De afbeelding hieronder is een voorbeeld van een algoritme dat een koersverloop analyseert. Dit algoritme help beleggers nu al veel met het zoeken naar steunpunten. Dit is denk ik nog maar het begin van het toepassen van algoritmes en machine learning in de financiële wereld. 
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/agfa-27-11-2019.jpg" alt="drawing" width="722" height="498" />
 
