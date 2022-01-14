@@ -10,7 +10,6 @@
     <ul>
        <h5>Vakken</h5>
        <ul>
-         
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Start">Smart Start</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Technology">Smart Technology</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Business">Smart Business</a></li>
