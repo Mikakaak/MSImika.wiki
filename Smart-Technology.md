@@ -11,7 +11,7 @@ Als eerste heb ik de ESP aangesloten. Om deze te programmeren heb ik het program
 
 ### Lichtsensor aansluiten
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/a43cd7a5-06a9-4e5f-8408-72757210171f.jpg" alt="drawing" width="270" height="480" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/a43cd7a5-06a9-4e5f-8408-72757210171f.jpg" alt="drawing" width="195" height="348" />
 
 Bij deze stap heb ik de lichtsensor en weerstand aangesloten. Deze lichtsensor kan informatie geven zonder deze te hoeven aflezen in Visual Studio Code. Op het beeldscherm kan je de waarden van de lichtsensor zien.
 
