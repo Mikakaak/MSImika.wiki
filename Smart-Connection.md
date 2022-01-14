@@ -2,7 +2,7 @@
 
 Met dit vak heb ik denk ik het minste ervaring. Voordat ik aan deze minor begon wist ik nog niet eens wat html was. Ik heb mijn best gedaan maar vond dit vak wel het moeilijkste. Toch heb ik naar mijn mening verschillende aspecten leuk in de praktijk kunnen brengen. Zie het voorbeeld dat ik geef met element inspecteren op de site van Impact IOT Solutions.
 
-** 1. Opdracht element inspecteren**
+**1. Opdracht element inspecteren**
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Cv%20Mika%20Kaak%20BCC.jpg" alt="drawing" width="960" height="540" />
 Bij deze opdracht gingen we onze cv op een originele manier leuker maken. Dit deden we door kennis te maken met html doormidden van 'element inspecteren'. Ik vond deze opdracht erg leuk en nuttig om kennis te maken met de html codes. ik was ook erg blij met het resultaat.
 
@@ -10,7 +10,11 @@ Bij deze opdracht gingen we onze cv op een originele manier leuker maken. Dit de
 <img src="https://github.com/Mikakaak/MSImika/blob/main/4d471427-35a3-4164-803c-cc4cb135a88a.jpg" alt="drawing" width="1132" height="1182" />
 Tijdens onze opdracht voor Impact IOT Solutions hebben we met onze projectgroep de website van Impact IOT Solutions bekeken. Bij het gebruik van 'element inspecteren' zagen we iets opvallends. we zagen dat een stukje tekst was weggevallen doordat deze dezelfde kleur had als de achtergrond. Het is erg leuk om de theorie de je geleerd krijgt zo te kunnen toepassen in de praktijk. Daarom wilde ik dit graag delen.
 
-** 2. Klassen opdracht **
+**2. Klassen opdracht**
 
+**3. Machine learning**
+
+**4. API**
+In een API is een soort koppeling met een andere database. Dit kan je bijvoorbeeld gebruiken om op je website live het weer te laten zien. De API haalt de informatie van het weer dan van een bepaalde bron; bijvoorbeeld een online weersite. In deze[API](https://api.covid19api.com/summary) kan je de html zien van de live corona doden in Nederland en andere landen. Als je op de site 'CTRL + F drukt' en 'Netherlands' intypt dan zie je in die regel de corona doden in nederland.
 
 
