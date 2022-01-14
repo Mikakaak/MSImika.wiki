@@ -1,5 +1,5 @@
 ###Smart Technology
-Hier begint mijn reis bij Smart Technology. Ik heb hier nog geen ervaring mee maar het lijkt mij erg leuk om kennis te maken met dit vak! Ik zal de verschillende stappen bij dit vak proberen te laten zien doormiddel van foto's. Hierbij zal ik ook aangeven hoe mijn kijk hierop is en hoe dit zou kunnen worden toegepast in het bedrijfsleven. persoonlijk lijkt mij dit laatste aspect het leukste, doordat dit ook dicht bij mijn opleiding als ondernemer ligt. 
+Hier begint mijn reis bij Smart Technology. Ik heb hier nog geen ervaring mee maar het lijkt mij erg leuk om kennis te maken met dit vak! Ik zal de verschillende stappen bij dit vak proberen te laten zien doormiddel van foto's. Hierbij zal ik ook aangeven hoe mijn kijk hierop is en hoe dit zou kunnen worden toegepast in het bedrijfsleven. persoonlijk lijkt mij dit laatste aspect het leukste, doordat dit ook dicht bij mijn opleiding als ondernemer ligt. Bij dit vak hebben we gebruik gemaakt van voorgeschreven codes op [robotexchange](https://www.robotexchange.io/). De workshops werden verzorgd door Mathijs van de Vegt.
 
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/f2888d3e-a49d-4141-8278-454bb438abf2.jpg" alt="drawing" width="195" height="348" />
