@@ -13,15 +13,23 @@ Als eerste heb ik de ESP aangesloten. Om deze te programmeren heb ik het program
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/a43cd7a5-06a9-4e5f-8408-72757210171f.jpg" alt="drawing" width="195" height="348" />
 
-Bij deze stap heb ik de lichtsensor en weerstand aangesloten. Deze lichtsensor kan informatie geven zonder deze te hoeven aflezen in Visual Studio Code.
+Bij deze stap heb ik de lichtsensor en weerstand aangesloten. Deze lichtsensor kan informatie geven zonder deze te hoeven aflezen in Visual Studio Code. Op het beeldscherm kan je de waarden van de lichtsensor zien.
 
 **Business lichtsensor** 
 
 Een lichtsensor kan je gebruiken om dingen visueel aantrekkelijker te maken of informatie over te dragen. Denk maar aan een verkeerslicht of een lampje dat aangeeft of je product oplaadt. Zo kan je producten erg makkelijk innoveren door een lampje toe te voegen en hiermee meer informatie aan de consument over te dragen. Hierdoor geef je je product meer opties en kan je je product onderscheiden op basis van 'product' in de marketing mix.
 
+### Vochtmeter aansluiten
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/60b5e28d-bda0-4b7a-bf1e-2dae528ae427.jpg" alt="drawing" width="195" height="348" />
 
+Na de lichtsensor heb ik de vochtmeter toegevoegd. Deze twee uitsteeksels kan je in de grond steken. De twee pinnen proberen stroom naar elkaar te sturen. Wanneer de grond vochtig is zal er meer stroom tussen de twee pinnen kunnen worden verzonden dan wanneer de grond droog is. Water geleidt namelijk makkelijker dan lucht. Dit werkt ook wanneer je met dezelfde vinger beide pinnen aanraakt zoals ik demonstreer op de foto.
+
+**Business**
+
+Met de kennis hoe vochtig de grond is kan een broer of tuinder hierop anticiperen door te bewateren. Stel dat een boer precies kan meten hoe vochtig de grond is dan kan hij deze bewateren. Hierdoor kan hij zijn opbrengst vergroten zonder zijn productie capaciteit direct te vergroten. Hiermee kan je tegenover je concurrenten sterker zijn in 'prijs' van de marketingmix.
+
+### Waterpomp Aansluiten
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/41c7a3bc-3b94-473e-86ce-6768794e06c6.jpg" alt="drawing" width="195" height="348" />
 
