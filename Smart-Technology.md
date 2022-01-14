@@ -37,7 +37,7 @@ Daarna heb ik de andere elementen, waaronder het relay en baterijdoosje toegevoe
 
 **Business**
 
-Door 
+Door al deze mogelijke aspecten te combineren kan je synergie creëren. Dit komt in het bedrijfsleven ook vaak voor. Door schaalvoordelen optimaal te benutten creëer je uiteindelijk een veel efficiënter proces.
 
 
 
