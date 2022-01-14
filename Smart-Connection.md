@@ -5,6 +5,8 @@ Met dit vak heb ik denk ik het minste ervaring. Voordat ik aan deze minor begon 
 
 https://github.com/Mikakaak/MSImika/blob/main/Cv%20Mika%20Kaak%20BCC.jpg
 
+https://github.com/Mikakaak/MSImika/blob/main/4d471427-35a3-4164-803c-cc4cb135a88a.jpg
+
 
 
 
