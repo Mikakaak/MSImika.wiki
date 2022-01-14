@@ -12,6 +12,8 @@ Tijdens onze opdracht voor Impact IOT Solutions hebben we met onze projectgroep 
 
 **2. Klassen opdracht**
 
+In de klassenopdracht fungeerde ik als projectleider. Deze rol vond ik bij mij passen omdat ik tijdens mijn opleiding ook les heb gehad in het aansturen van mensen. Echter, heb ik ook geleerd dat het aansturen van een groep van ongeveer 25 af te raden is. ik heb mij voornamelijk bezig gehouden met het de planning, tijdsbewaking en communicatie. Deze communicatie deed ik tussen de projectleider van de verschillende teams. De opdracht vond ik lastig omdat het doel naar mijn mening nog niet helemaal goed gedefinieerd was. Zo werd later pas duidelijk of de portfolio's daadwerkelijk op de site moesten worden geüpload of niet.
+
 **3. Machine learning**
 
 Machine learning draait om het zelfleren van computers door verbanden te leggen en algoritmes te maken. De meest interessante toepassing van machine learning vind ik die op de financiële markten. Dit kan zowel op de de cryptomarkt, aandelenmarkt als alle andere markten. Met machine learning kunnen veel data worden geanalyseerd en hier ook verbanden in worden uit worden getrokken. Dit kan je als belegger een kennis voorsprong geven.
