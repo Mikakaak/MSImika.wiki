@@ -33,8 +33,11 @@ Met de kennis hoe vochtig de grond is kan een broer of tuinder hierop anticipere
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/41c7a3bc-3b94-473e-86ce-6768794e06c6.jpg" alt="drawing" width="195" height="348" />
 
+Daarna heb ik de andere elementen, waaronder het relay en baterijdoosje toegevoegd met als doel een werkende waterpomp te creëren. Bij een zelf bepaalde waarde in Visual Studio Code wordt de waterpomp geactiveerd. Dit kan bij voorbeeld in het meest gunstige moment als de lichtsensor meet dat het donker is (hierdoor verdamp het water niet) en als de de vochtigheidsmeter meet dat de grond te droog is.
 
+**Business**
 
+Door 
 
 
 
