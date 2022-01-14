@@ -14,7 +14,11 @@ Tijdens onze opdracht voor Impact IOT Solutions hebben we met onze projectgroep 
 
 **3. Machine learning**
 
-Machine learning draait om het zelfleren van computers door verbanden te leggen en algoritmes te maken. De meest interessante toepassing van machine learning vind ik die op de financiële markten. Dit kan zowel op de 
+Machine learning draait om het zelfleren van computers door verbanden te leggen en algoritmes te maken. De meest interessante toepassing van machine learning vind ik die op de financiële markten. Dit kan zowel op de de cryptomarkt, aandelenmarkt als alle andere markten. Met machine learning kunnen veel data worden geanalyseerd en hier ook verbanden in worden uit worden getrokken. Dit kan je als belegger een kennis voorsprong geven.
+
+Naast deze kennis voorsprong kan je nog veel verder gaan met machine learning. Zo kan je er zelfs voor kiezen om jouw vermogen doormiddel van machine learning te laten belleggen zonder hier zelf eerst een goedkeuring voor te geven. Hierdoor kan met jouw vermogen worden gehandeld op basis van nieuwsberichten die jouw algoritme al heeft gelezen voordat ook maar één persoon op de wereld te tijd gehad om hierop te reageren of te handelen. Deze tijdswinst lijkt minimaal maar op financiële markten gaat het om secondes en soms nog wel minder.
+
+<img src="https://github.com/Mikakaak/MSImika/blob/main/agfa-27-11-2019.jpg" alt="drawing" width="722" height="498" />
 
 **4. API**
 In een API is een soort koppeling met een andere database. Dit kan je bijvoorbeeld gebruiken om op je website live het weer te laten zien. De API haalt de informatie van het weer dan van een bepaalde bron; bijvoorbeeld een online weersite. In deze [API](https://api.covid19api.com/summary) kan je de html zien van de live corona doden in Nederland en andere landen. Als je op de site 'CTRL + F drukt' en 'Netherlands' intypt dan zie je in die regel de corona doden in nederland. Op de Onderstaande afbeelding staan twee API's. Een van het weer in Doetinchem waar ik woon en een van de huidige corona doden.
