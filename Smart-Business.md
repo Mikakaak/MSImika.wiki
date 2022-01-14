@@ -14,8 +14,17 @@ Het meest interessant vind ik de afbeelding die ik hieronder heb geplaats. Tijde
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202021-09-03%20at%2010.19.09.jpeg" alt="drawing" width="600" height="600" />
 
+** 2. Lean canvas **
 
+Bij deze opdracht zijn we aan de gang gegaan met het lean canvas. Zoals je onder op de afbeelding kan zien hebben we zelf een lean canvas ingevuld. Dit hebben we gedaan voor het bedrijf AXA. Ik vind deze les erg leuk en zeer interessant. Ik vond Geert Rensen een erg goede workshop geven en heb hem ook persoonlijk vragen gesteld. Zo vroeg ik: wat hij dacht dat de grootste reden is dat veel projecten of veranderingen niet of niet goed slagen. Hij gaf daarbij aan dat hij dacht dat soms niet wordt nagedacht over het doel of de verbetering en dat het formuleren hiervan het aller belangrijkste is. 
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/35be0782-0a3a-4346-8ba0-3756da92b936.jpg" alt="drawing" width="600" height="348" />
 
+** 3. Ilke Oner presentatie **
+
+Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier laten kijken naar samenwerken. het meest interessante vond ik haar opmerking over de mensen waar jij tegen opkijkt en dat de eigenschappen over die mensen veel zegt over jezelf. Daarnaast vond ik het ook erg interessant wat zei zij over erfenissen. Dat wanneer jij je aan iemand ergert dan moet je bij jezelf te raden gaan waarom.
+
+** 4. Paul Kanis presentatie **
+
+Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor Impact IOT Solutions. Hieronder op de afbeelding is het resultaat te zien. het model waar we mee gewerkt hebben heet het TOM model.
 
