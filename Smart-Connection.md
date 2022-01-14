@@ -15,6 +15,6 @@ Tijdens onze opdracht voor Impact IOT Solutions hebben we met onze projectgroep 
 **3. Machine learning**
 
 **4. API**
-In een API is een soort koppeling met een andere database. Dit kan je bijvoorbeeld gebruiken om op je website live het weer te laten zien. De API haalt de informatie van het weer dan van een bepaalde bron; bijvoorbeeld een online weersite. In deze[API](https://api.covid19api.com/summary) kan je de html zien van de live corona doden in Nederland en andere landen. Als je op de site 'CTRL + F drukt' en 'Netherlands' intypt dan zie je in die regel de corona doden in nederland.
+In een API is een soort koppeling met een andere database. Dit kan je bijvoorbeeld gebruiken om op je website live het weer te laten zien. De API haalt de informatie van het weer dan van een bepaalde bron; bijvoorbeeld een online weersite. In deze [API](https://api.covid19api.com/summary) kan je de html zien van de live corona doden in Nederland en andere landen. Als je op de site 'CTRL + F drukt' en 'Netherlands' intypt dan zie je in die regel de corona doden in nederland.
 
 
