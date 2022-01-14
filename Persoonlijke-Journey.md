@@ -4,4 +4,5 @@ Op deze pagina wil ik graag mijn smart journey bijhouden. De smart journey is ee
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/klantreis-ingevuld.png" alt="drawing" width="999" height="517" />
 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/005efebb-1b7e-4a4c-a944-c8176d76985e.jpg" alt="drawing" width="664" height="166" />
 
