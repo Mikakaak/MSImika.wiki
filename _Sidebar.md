@@ -18,9 +18,10 @@
        </ul>
     </ul>
     <ul>
-       <h5>Competenties</h5>
+       <h5>Work shops/ extra's</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Competenties">Competenties</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Work shops">Work shops</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Extra">Extra</a></li>
        </ul>
     </ul>
     <ul>
