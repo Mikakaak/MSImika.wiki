@@ -28,3 +28,4 @@ Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier late
 
 Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor Impact IOT Solutions. Hieronder op de afbeelding is het resultaat te zien. het model waar we mee gewerkt hebben heet het TOM model.
 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/e7573feb-5e8d-4a4d-9c77-e08d85c7dc45.jpg" alt="drawing" width="880" height="566" />
