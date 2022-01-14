@@ -25,7 +25,7 @@ Een lichtsensor kan je gebruiken om dingen visueel aantrekkelijker te maken of i
 
 Na de lichtsensor heb ik de vochtmeter toegevoegd. Deze twee uitsteeksels kan je in de grond steken. De twee pinnen proberen stroom naar elkaar te sturen. Wanneer de grond vochtig is zal er meer stroom tussen de twee pinnen kunnen worden verzonden dan wanneer de grond droog is. Water geleidt namelijk makkelijker dan lucht. Dit werkt ook wanneer je met dezelfde vinger beide pinnen aanraakt zoals ik demonstreer op de foto.
 
-**Business**
+**Business vochtmeter**
 
 Met de kennis hoe vochtig de grond is kan een broer of tuinder hierop anticiperen door te bewateren. Stel dat een boer precies kan meten hoe vochtig de grond is dan kan hij deze bewateren. Hierdoor kan hij zijn opbrengst vergroten zonder zijn productie capaciteit direct te vergroten. Hiermee kan je tegenover je concurrenten sterker zijn in 'prijs' van de marketingmix.
 
