@@ -14,6 +14,8 @@ Tijdens onze opdracht voor Impact IOT Solutions hebben we met onze projectgroep 
 
 **3. Machine learning**
 
+Machine learning draait om het zelfleren van computers door verbanden te leggen en algoritmes te maken. De meest interessante toepassing van machine learning vind ik die op de financiële markten. Dit kan zowel op de 
+
 **4. API**
 In een API is een soort koppeling met een andere database. Dit kan je bijvoorbeeld gebruiken om op je website live het weer te laten zien. De API haalt de informatie van het weer dan van een bepaalde bron; bijvoorbeeld een online weersite. In deze [API](https://api.covid19api.com/summary) kan je de html zien van de live corona doden in Nederland en andere landen. Als je op de site 'CTRL + F drukt' en 'Netherlands' intypt dan zie je in die regel de corona doden in nederland. Op de Onderstaande afbeelding staan twee API's. Een van het weer in Doetinchem waar ik woon en een van de huidige corona doden.
 
