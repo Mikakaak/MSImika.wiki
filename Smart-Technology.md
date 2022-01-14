@@ -15,7 +15,7 @@ Als eerste heb ik de ESP aangesloten. Om deze te programmeren heb ik het program
 
 Bij deze stap heb ik de lichtsensor en weerstand aangesloten. Deze lichtsensor kan informatie geven zonder deze te hoeven aflezen in Visual Studio Code.
 
-**Business Lichtsensor** 
+**Business lichtsensor** 
 
 Een lichtsensor kan je gebruiken om dingen visueel aantrekkelijker te maken of informatie over te dragen. Denk maar aan een verkeerslicht of een lampje dat aangeeft of je product oplaadt. Zo kan je producten erg makkelijk innoveren door een lampje toe te voegen en hiermee meer informatie aan de consument over te dragen. Hierdoor geef je je product meer opties en kan je je product onderscheiden op basis van 'product' in de marketing mix.
 
