@@ -12,7 +12,7 @@ Take: kennis en kunde van Github, html en robotica.
 
 Het meest interessant vind ik de afbeelding die ik hieronder heb geplaats. Tijdens mijn opleiding heb ik weinig tot niks geleerd op het gebied van IT. daarom vind ik de gives voor mij zeer relevant.
 
-
+<img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202021-09-03%20at%2010.19.09.jpeg" alt="drawing" width="1000" height="1000" />
 
 
 
