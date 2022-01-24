@@ -18,9 +18,10 @@
        </ul>
     </ul>
     <ul>
-       <h5>Work shop Ftot's</h5>
+       <h5>Extra's</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Work shops">Work shop foto's</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Kahoot</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Powerpoint</a></li>
        </ul>
     </ul>
     <ul>
