@@ -67,7 +67,8 @@ Dit monitoren kan op verschillende wijzen worden gedaan. Zo kunnen bewaking came
 ## Hoe zou een business model canvas van deze casus eruit zien?
 
 Om een duidelijk beeld te geven hoe de casus eruit ziet zal in deze deelvraag een lean canvas worden gemaakt. Hieruit kan overzichtelijk worden opgemaakt wat de voordelen kunnen zijn. Het lean canvas zal worden gemaakt op basis van het bedrijf dat deze dienst aanbiedt. Onder dit lean canvas zullen de belangrijkste aspecten verder worden uitgelicht. 
-https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202022-01-25%20at%2023.59.43.jpeg
+
+<img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202022-01-25%20at%2023.59.43.jpeg" alt="drawing" width="900" height="414" />
 ## Wat is de toegevoegde waarde van dit bedrijf? 
 
 Zoals bij figuur 1 is weergegeven, is de belangrijkste toegevoegde waarde gemak. In deze paragraaf zullen de andere voordelen verder worden uitgelicht.
