@@ -39,6 +39,8 @@ Daarna heb ik de andere elementen, waaronder het relay en baterijdoosje toegevoe
 
 Door al deze mogelijke aspecten te combineren kan je synergie creëren. Dit komt in het bedrijfsleven ook vaak voor. Door schaalvoordelen optimaal te benutten creëer je uiteindelijk een veel efficiënter proces.
 
+### Doosje
+Samen met Tobias heb ik het doosje ontworpen voor de PCB. Doordat wij elkaar niet meer fysiek hebben gezien nadat het doosje is uitgeprint heb ik hier d elink gedeeld naar zijn demonstratie van het doosje. De video is te bekijken door op deze [link](https://www.youtube.com/watch?v=D275gXuEPyg) te klikken.
 
 
 
