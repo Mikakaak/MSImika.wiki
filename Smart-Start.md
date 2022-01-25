@@ -6,12 +6,15 @@ Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn
 ### Kopen bedrijven in de toekomst licht in plaats van lampen?
 
 **Voorwoord**
+
 Het klinkt misschien gek, want ligt kan je toch helemaal niet kopen? Maar de Smart Industrie revolutie gaat gepaard met nieuwe business modellen. In dit onderzoek ga ik onderzoeken hoe een businessmodel eruit zou kunnen zien van een bedrijf dat licht verkoopt in plaats van lampen. Ik zal hierbij ook ingaan op de praktische uitvoeren. De focus zal ook liggen op de value proposition van het lean canvas. Het lean canvas zal lijdend zijn bij het onderzoek.
 
 **Management samenvatting**
+
 Zoals in het voorwoord is weergegeven zal dit onderzoek worden uitgevoerd aan de hand van een lean canvas. Vervolgens zullen hier aspecten uit worden toegelicht om de uiteindelijke hoofdvraag te kunnen beantwoorden. Deze hoofdvraag luidt; kopen bedrijven in de toekomst licht in plaats van lampen?
 
 **Inhoudsopgave**
+
  - Hoofd- en deelvragen
  - Verantwoording van de onderzoeksmethode
  - Hoe ziet de casus eruit?
