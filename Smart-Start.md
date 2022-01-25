@@ -9,10 +9,6 @@ Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn
 
 Het klinkt misschien gek, want ligt kan je toch helemaal niet kopen? Maar de Smart Industrie revolutie gaat gepaard met nieuwe business modellen. In dit onderzoek ga ik onderzoeken hoe een businessmodel eruit zou kunnen zien van een bedrijf dat licht verkoopt in plaats van lampen. Ik zal hierbij ook ingaan op de praktische uitvoeren. De focus zal ook liggen op de value proposition van het lean canvas. Het lean canvas zal lijdend zijn bij het onderzoek.
 
-**Management samenvatting**
-
-Zoals in het voorwoord is weergegeven zal dit onderzoek worden uitgevoerd aan de hand van een lean canvas. Vervolgens zullen hier aspecten uit worden toegelicht om de uiteindelijke hoofdvraag te kunnen beantwoorden. Deze hoofdvraag luidt; kopen bedrijven in de toekomst licht in plaats van lampen?
-
 **Inhoudsopgave**
 
  - Hoofd- en deelvragen
@@ -75,12 +71,28 @@ _Figuur 1_
 
 Zoals bij figuur 1 is weergegeven, is de belangrijkste toegevoegde waarde gemak. In deze paragraaf zullen de andere voordelen verder worden uitgelicht.
 
+De voordelen voor de afnemer zijn:
+- Gemak
+- Duurzame verlichting in het gebouw zonder grote investering
+- Geen conciërge die verantwoordelijk is voor het vervangen van lampen
+- lampen worden ook vervangen op plekken waar moeilijker bij te komen is
+- Het bedrijf dat de dienst levert monitort ook zelf of een lamp kapot is
 
 
 ## Welke bedrijven zouden hier baat bij hebben?
-Deze deelvraag zal worden beantwoord door te onderzoeken 
+De bedrijven die het meeste profiteren zijn bedrijven die wat groter zijn maar te klein voor het vast in dienst hebben van een conciërge. Daarnaast zijn hieronder voorbeelden opgesomd van bedrijven die hier gebruik van zouden kunnen maken.
 
-## Conclusie
+Voorbeelden:
+- Een woningbouw stichting. De woningbouw kan een contract afsluiten voor het verlichten van galerijen of hallen.
+- Bedrijven hoge plafonds. Mocht het bedrijf hoge plafonds hebben dan is het niet zo makkelijk om de lampen te vervangen
+- Overheidsgebouwen. Overheden kunnen een contract afsluiten om bijvoorbeeld brandweer kazernes of politie bureaus van licht te voorzien.
+
+## Is het waarschijnlijk dat bedrijven in de toekomst gebruik zullen maken van dit business model?
+Ikzelf denk dat dit business model best wel kans van slagen heeft. Je ziet nu ook steeds meer bedrijven die hun panden verkopen en deze vervolgens weer terug leasen. Dit business model volgt dezelfde trend.
+
+Het grootste belang zijn wel de schaalvoordelen die gehaald moeten worden om dit idee rendabel te maken. Dit zou sneller behaald kunne worden door meer diensten toe te voegen dan alleen het licht verzorgen. denk hierbij aan het schoon houden van het gebouw. 
+
+Ik denk dat dit idee binnen 5 en 10 jaar kan worden gerealiseerd.
 
 
 
