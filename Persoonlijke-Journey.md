@@ -7,18 +7,23 @@ Op deze pagina wil ik graag mijn smart journey bijhouden. De smart journey is ee
 <img src="https://github.com/Mikakaak/MSImika/blob/main/005efebb-1b7e-4a4c-a944-c8176d76985e.jpg" alt="drawing" width="664" height="166" />
 
 **Oriëntatie met de Minor**
+
 Ik kwam de minor voor het eerst tegen in een lijst van door de HAN aangeboden minors. 
 
 **Afweging met andere minors**
+
 Hierbij viel mij op de minor Smart Industry en financieel advies particulier op.
 
 **Beslissing keuze voor Smart Industry**
+
 Ik heb gekozen voor de opleiding Smart Industry omdat ik graag meer wilde leren over de revolutie 4.o. Dit heeft voor mij de doorslag gegeven.
 
 **Dorlopen minor zelf**
+
 Ik heb geprobeerd mijzelf actief op te stellen en andere te helpen. Toch heb ik gemerkt dat veel vakken zoals smart technology en smart connection mij niet liggen. Ik vond Smart start daarnaast een herhaling in het klein van wat ik eerder heb geleerd op het gebied van onderzoek doen.
 
 **Wat heeft de minor mij opgeleverd?**
+
 Ondanks dat veel vakken van de minor mij niet zo lagen heb ik erg veel geleerd. Het meeste heb ik geleerd van de vele gastcolleges die ik als zeer leuk heb ervaren. Daarnaast heb ik tijdens de minor mijn netwerk kunnen uitbreiden.
 
 
