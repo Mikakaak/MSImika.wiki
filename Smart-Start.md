@@ -35,7 +35,7 @@ Zoals in het voorwoord is weergegeven zal dit onderzoek worden uitgevoerd aan de
 
 4. Welke bedrijven zouden hier baat bij hebben?
 
-5.Is het waarschijnlijk dat bedrijven in de toekomst gebruik zullen maken van dit business model?
+5. Is het waarschijnlijk dat bedrijven in de toekomst gebruik zullen maken van dit business model?
 
 
 **Verantwoording van de onderzoeksmethode**
@@ -70,6 +70,7 @@ Om een duidelijk beeld te geven hoe de casus eruit ziet zal in deze deelvraag ee
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202022-01-25%20at%2023.59.43.jpeg" alt="drawing" width="900" height="414" />
 _Figuur 1_
+
 ## Wat is de toegevoegde waarde van dit bedrijf? 
 
 Zoals bij figuur 1 is weergegeven, is de belangrijkste toegevoegde waarde gemak. In deze paragraaf zullen de andere voordelen verder worden uitgelicht.
