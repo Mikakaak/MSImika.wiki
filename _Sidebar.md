@@ -20,8 +20,8 @@
     <ul>
        <h5>Extra's</h5>
        <ul>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Kahoot</a></li>
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Powerpoint</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Kahoot">Kahoot</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Kahoot">Powerpoint</a></li>
        </ul>
     </ul>
     <ul>
