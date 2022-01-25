@@ -11,13 +11,21 @@ Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn
 Het klinkt misschien gek, want ligt kan je toch helemaal niet kopen? Maar de Smart Industrie revolutie gaat gepaard met nieuwe business modellen. In dit onderzoek ga ik onderzoeken hoe een businessmodel eruit zou kunnen zien van een bedrijf dat licht verkoopt in plaats van lampen. Ik zal hierbij ook ingaan op de praktische uitvoeren. De focus zal ook liggen op de value proposition van het lean canvas. Dit model zal lijdend zijn bij het onderzoek.
 
 **Inhoudsopgave**
-
+ 
 **Hoofd- en deelvragen**
-Hoe ziet 
+
+Hoe ziet de casus eruit?
+
 Hoe zou een business model van deze casus eruit zien?
-Wat is de toegevoegde waarde van een bedrijf 
+
+Wat is de toegevoegde waarde van een bedrijf (value proposition)? 
+
 Welke bedrijven zouden hier baat bij hebben?
 
+Is het waarschijnlijk dat bedrijven in de toekomst licht kopen in plaats van lampen?
+
+
+## Hoe ziet de casus eruit?
 
 
 
