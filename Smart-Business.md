@@ -32,12 +32,13 @@ Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor
 
 **5. Bedrijfsprocessen**
 
-Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Management processen (besturende), Primaire processen (operationele) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.).
+Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het bedrijf een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Management processen (besturende), Primaire processen (operationele) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.). Onder management processen vallen alle bestuurlijke activiteiten zoals plannen, controleren, evalueren en bijsturen. Het primaire proces beschrijft vaak het Productproces of de dienstverlening. Voor een productproces kan gedacht worden aan productontwerp of distributie, voor een dienstverlening kan deze bestaan uit een intake of behandeling. Tot slot zijn er de ondersteunende processen. Deze bestaan vaak uit het ondersteunen van de primaire processen en indirect ook de management processen. Hierbij kan worden gedacht aan faciliteiten zoals vesteging, personeel of financiën. 
 
-Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn. Hierbij zal niet worden ingegaan de onderdelen die voor Impact IOT Solutions hetzelfde blijven(SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS, z.d.).
+Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn. Hierbij zal niet worden ingegaan de onderdelen die voor Impact IOT Solutions hetzelfde blijven (SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS, z.d.).
 
 Management proces:
--
+- Visie, strategie en doelstelling voor het nieuwe product
+
 Primaire proces:
 
 - Het ontwikkelen en programmeren van de software voor de HomeCube. 
@@ -46,7 +47,6 @@ Primaire proces:
 Ondersteunende proces:
 
 - Customer support en Service
-- 
 
 Bronnen:
 - Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
