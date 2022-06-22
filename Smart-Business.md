@@ -2,7 +2,7 @@
 
 Zoals ik in de inleiding al kort aangaf heeft dit vak het meeste raakvlak met mijn opleiding. Modellen zoals een lean canvas of customer journey heb ik al vaker mee gewerkt. Dit geldt ook voor het model value proposition die ik eerder heb gebruikt als aanvulling op een lean canvas. Het lastige van Smart business vind ik dat veel modellen die ik uit mijn hoofd heb geleerd en mee heb gewerkt worden aangepast en veranderd. Ik denk dat veel studenten niet weten waar de originele modellen vandaan komen en waar ze voor bedoelt zijn.
 
-** 1. Give and Take **
+**1. Give and Take**
 
 Aan het begin van Smart business hebben we besproken wat we konden geven en nemen. Ik vond dit een zeer nuttige opdracht. Hierdoor heb ik meer inzicht gekregen in welke opleidingen iedereen deed. Hieronder heb ik weergegeven wat mijn give and takes waren.
 
@@ -14,17 +14,17 @@ Het meest interessant vind ik de afbeelding die ik hieronder heb geplaats. Tijde
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202021-09-03%20at%2010.19.09.jpeg" alt="drawing" width="600" height="600" />
 
-** 2. Lean canvas **
+**2. Lean canvas**
 
 Bij deze opdracht zijn we aan de gang gegaan met het lean canvas. Zoals je onder op de afbeelding kan zien hebben we zelf een lean canvas ingevuld. Dit hebben we gedaan voor het bedrijf AXA. Ik vind deze les erg leuk en zeer interessant. Ik vond Geert Rensen een erg goede workshop geven en heb hem ook persoonlijk vragen gesteld. Zo vroeg ik: wat hij dacht dat de grootste reden is dat veel projecten of veranderingen niet of niet goed slagen. Hij gaf daarbij aan dat hij dacht dat soms niet wordt nagedacht over het doel of de verbetering en dat het formuleren hiervan het aller belangrijkste is. 
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/35be0782-0a3a-4346-8ba0-3756da92b936.jpg" alt="drawing" width="600" height="348" />
 
-** 3. Ilke Oner presentatie **
+**3. Ilke Oner presentatie**
 
 Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier laten kijken naar samenwerken. het meest interessante vond ik haar opmerking over de mensen waar je tegen opkijkt en dat de eigenschappen over die mensen veel zegt over jezelf. Daarnaast vond ik het ook erg interessant wat zei zij over ergernissen. Dat wanneer je je aan iemand ergert, je bij jezelf te raden moet gaan waarom. Ik heb Ilke ook gevolgd op linked in en heb een aantal "Boost Your Business & Brain Podcasts". 
 
-** 4. Paul Kanis presentatie **
+**4. Paul Kanis presentatie**
 
 Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor Impact IOT Solutions. Hieronder op de afbeelding is het resultaat te zien. het model waar we mee gewerkt hebben heet het TOM model.
 
@@ -36,6 +36,14 @@ Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende kete
 
 Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn.
 
-Primaire proces:
+- Primaire proces:
+
+
+- Management proces:
+
+
+- Ondersteunende proces:
+
+
 Bronnen:
 Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
