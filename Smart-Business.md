@@ -22,10 +22,17 @@ Bij deze opdracht zijn we aan de gang gegaan met het lean canvas. Zoals je onder
 
 ** 3. Ilke Oner presentatie **
 
-Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier laten kijken naar samenwerken. het meest interessante vond ik haar opmerking over de mensen waar jij tegen opkijkt en dat de eigenschappen over die mensen veel zegt over jezelf. Daarnaast vond ik het ook erg interessant wat zei zij over erfenissen. Dat wanneer jij je aan iemand ergert dan moet je bij jezelf te raden gaan waarom.
+Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier laten kijken naar samenwerken. het meest interessante vond ik haar opmerking over de mensen waar je tegen opkijkt en dat de eigenschappen over die mensen veel zegt over jezelf. Daarnaast vond ik het ook erg interessant wat zei zij over ergernissen. Dat wanneer je je aan iemand ergert, je bij jezelf te raden moet gaan waarom. Ik heb Ilke ook gevolgd op linked in en heb een aantal "Boost Your Business & Brain Podcasts". 
 
 ** 4. Paul Kanis presentatie **
 
 Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor Impact IOT Solutions. Hieronder op de afbeelding is het resultaat te zien. het model waar we mee gewerkt hebben heet het TOM model.
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/e7573feb-5e8d-4a4d-9c77-e08d85c7dc45.jpg" alt="drawing" width="880" height="566" />
+
+** 5. Bedrijfsprocessen **
+
+Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Primaire processen (operationele), Management processen (besturende) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.).
+
+Bronnen:
+Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
