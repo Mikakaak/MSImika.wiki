@@ -37,16 +37,18 @@ Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende kete
 Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn. Hierbij zal niet worden ingegaan de onderdelen die voor Impact IOT Solutions hetzelfde blijven (SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS, z.d.).
 
 Management proces:
-- Visie, strategie en doelstelling voor het nieuwe product
+
+- Visie, strategie en doelstelling voor de HomeCube
 
 Primaire proces:
 
 - Het ontwikkelen en programmeren van de software voor de HomeCube. 
-- Marketing en distributie
+- Marketing 
+- distributie (via installateurs)
 
 Ondersteunende proces:
 
-- Customer support en Service
+- Customer support en Service voor de HomeCube
 
 Bronnen:
 - Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
