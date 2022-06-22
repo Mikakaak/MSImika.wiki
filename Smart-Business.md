@@ -30,9 +30,12 @@ Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/e7573feb-5e8d-4a4d-9c77-e08d85c7dc45.jpg" alt="drawing" width="880" height="566" />
 
-** 5. Bedrijfsprocessen **
+**5. Bedrijfsprocessen**
 
 Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Primaire processen (operationele), Management processen (besturende) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.).
 
+Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn.
+
+Primaire proces:
 Bronnen:
 Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
