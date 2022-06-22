@@ -32,18 +32,24 @@ Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor
 
 **5. Bedrijfsprocessen**
 
-Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Primaire processen (operationele), Management processen (besturende) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.).
+Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Management processen (besturende), Primaire processen (operationele) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.).
 
-Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn.
+Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn. Hierbij zal niet worden ingegaan de onderdelen die voor Impact IOT Solutions hetzelfde blijven(SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS, z.d.).
 
-- Primaire proces:
+Management proces:
+-
+Primaire proces:
 
+- Het ontwikkelen en programmeren van de software voor de HomeCube. 
+- Marketing en distributie
 
-- Management proces:
+Ondersteunende proces:
 
-
-- Ondersteunende proces:
-
+- Customer support en Service
+- 
 
 Bronnen:
-Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
+- Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
+- SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS. (z.d.). Soorten processen. Geraadpleegd op 22 juni 2022, van http://123management.nl/0/020_structuur/a230_structuur_01_soorten_processen.html
+
+
