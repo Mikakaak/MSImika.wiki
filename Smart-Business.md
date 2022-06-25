@@ -52,7 +52,7 @@ Ondersteunende proces:
 
 - Customer support en Service voor de HomeCube
 
-**7. Processen bij het ontwerpen van de HomeCube**
+**7. Design Thinking proces bij het ontwerpen van de HomeCube**
 
 Bij het ontwerpen van de HomeCube is gebruik gemaakt van het Design Thinking model. Dit model is ook behandeld in de les van Smart Indsutry. Het Model biedt handvatten voor het ontwerpen en uitwerken van een nieuw prototype zoals de HomeCube. Dit model past erg goed bij de opleiding Smart Industry doordat het je op meerdere perspectieven laat kijken naar oplossingen. Het proces ontwerpproces van de HomeCube verliep niet erg goed naar onze mening. het model geeft duidelijk inzicht in het pijnpunt van deze opdracht en wil ik daarom ook graag aanhalen.
 
@@ -65,9 +65,23 @@ Het design thinking model bestaat de volgende fases (The 5 Stages in the Design 
 
 Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. We hadden de Empathize en Define stappen goed op papier staan en konden een duidelijke omschrijving geven van het probleem. Echter, wisten we niet goed genoeg hoe we hier met de HomeCube een oplossing mee moesten bieden. Hierdoor belandde we tijdens het proces in een soort loop waarbij we iedere keer terug moesten naar de tekentafel, wat ons veel tijd heeft gekost. Hierdoor is het ook niet tot prototype gekomen. Dit heeft ook te maken met het feit dat door het wegvallen van Max we nog maar met twee over waren.
 
+**8. Positie in de keten**
+In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube had kunnen betekenen voor de positie in de keten. Deze zou namelijk sterk veranderen. 
+
+Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
+- Ruwe grondstoffen
+- Mijnbedrijf
+- Producent
+- Distributeur
+- Koper
+- Eindgebruiker
+
+Nu is het zo dat eindgebruikers afhankelijk zijn van energieleveranciers voor hun energie behoeftes. Met de HomeCube worden deze energieleveranciers buitenspel gezet en de keten verkort. Deze trend zie je steeds meer, de kosten lopen namelijk op naarmate er meer schakels zijn van grondstof tot eindgebruiker. In deze case zorgt de HomeCube ervoor dat hij zelf regelt waar hij de energie voor een huishouden vandaan haalt. Dit zal meestal vanuit zon- of windenergie zijn en steeds minder vanuit het stroomnet. Hierdoor zal een energie leverancier een steeds minder belangrijke rol gaan spelen in de keten.
+
 Bronnen:
 - Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
 - SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS. (z.d.). Soorten processen. Geraadpleegd op 22 juni 2022, van http://123management.nl/0/020_structuur/a230_structuur_01_soorten_processen.html
 - The 5 Stages in the Design Thinking Process. (2022, 3 juni). The Interaction Design Foundation. Geraadpleegd op 25 juni 2022, van https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process
+- Bogaerts, S. (z.d.). Hoofdstuk 1 De keten De keten Grondstofwinning Producent Groothandel Detailhandel Consument 8 1 - PDF Free Download. Adoc.Pub. Geraadpleegd op 25 juni 2022, van https://adoc.pub/hoofdstuk-1-de-keten-de-keten-grondstofwinning-producent-gro.html
 
 
