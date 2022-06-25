@@ -34,7 +34,7 @@ Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor
 
 Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het bedrijf een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Management processen (besturende), Primaire processen (operationele) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.). Onder management processen vallen alle bestuurlijke activiteiten zoals plannen, controleren, evalueren en bijsturen. Het primaire proces beschrijft vaak het Productproces of de dienstverlening. Voor een productproces kan gedacht worden aan productontwerp of distributie, voor een dienstverlening kan deze bestaan uit een intake of behandeling. Tot slot zijn er de ondersteunende processen. Deze bestaan vaak uit het ondersteunen van de primaire processen en indirect ook de management processen. Hierbij kan worden gedacht aan faciliteiten zoals vesteging, personeel of financiën. 
 
-Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn. Hierbij zal niet worden ingegaan de onderdelen die voor Impact IOT Solutions hetzelfde blijven (SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS, z.d.).
+Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze bedrijfsprocessen worden beschreven. Hieronder zal worden beschreven wat in de businesscase van HomeCube de bedrijfsprocessen op de drie verschillende niveaus kunnen zijn. Hierbij zal niet worden ingegaan op de onderdelen die voor Impact IOT Solutions hetzelfde blijven (SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS, z.d.).
 
 **6. Bedrijfsprocessen bij de HomeCube**
 
@@ -52,8 +52,21 @@ Ondersteunende proces:
 
 - Customer support en Service voor de HomeCube
 
+**7. Processen bij het ontwerpen van de HomeCube**
+
+Bij het ontwerpen van de HomeCube is gebruik gemaakt van het Design Thinking model. Dit model is ook behandeld in de les van Smart Indsutry. Het Model biedt handvatten voor het ontwerpen en uitwerken van een nieuw prototype zoals de HomeCube. Het proces ontwerpproces van de HomeCube verliep niet erg goed ne het model geeft inzicht in het pijnpunt.
+
+Het design thinking model bestaat de volgende fases (The 5 Stages in the Design Thinking Process, 2022):
+- Empathize (Achterhalen behoeftes eindgebruiker)
+- Define (Formuleren behoeftes eindgebruiker)
+- Ideate (Overkom obstakels en bedenk ideeën)
+- Prototype (Kom met een prototype)
+- Test (Test het prototype) 
+
+Tijdens het proces van de HomeCube liepen ik en Thomas vast bij het
 Bronnen:
 - Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
 - SOORTEN PROCESSEN procesdenken procesindeling procesclassificatie hierarchisch processchema HPS. (z.d.). Soorten processen. Geraadpleegd op 22 juni 2022, van http://123management.nl/0/020_structuur/a230_structuur_01_soorten_processen.html
+- The 5 Stages in the Design Thinking Process. (2022, 3 juni). The Interaction Design Foundation. Geraadpleegd op 25 juni 2022, van https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process
 
 
