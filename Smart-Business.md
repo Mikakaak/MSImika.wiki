@@ -38,32 +38,36 @@ Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze be
 
 **6. Bedrijfsprocessen bij de HomeCube**
 
-*Management proces:
+Management proces:
 
 - Visie, strategie en doelstelling voor de HomeCube
 
-Uitleg: 
+Uitleg: Voor een nieuw product als de HomeCube zal een doelstelling, visie en strategie moeten worden geformuleerd. Deze moeten antwoord geven op de vraag waar het product voor staat.
 
 Primaire proces:
 
-- Het ontwikkelen en programmeren van de software voor de HomeCube. 
+- Het ontwikkelen van de software voor de HomeCube. 
 - Marketing 
 - distributie (via installateurs)
+
+Uitleg: Het primaire proces zal bestaan uit het ontwikkelen van de software. Daarnaast zal Impact IOT Solutions de marketing richting de afnemers moeten verzorgen. Tot slot volgt de distributie. Deze zal verlopen van de producent naar de afnemers van Impact IOT Solutions. Het programmeren zal waarschijnlijk gebeuren bij de producent.
 
 Ondersteunende proces:
 
 - Customer support en Service voor de HomeCube
+
+Uitleg: Veel faciliteiten zoals vesting of personeel zijn al aanwezig binnen Impact IOT Solutions. Echter, geldt dat niet service en support. Voor gerichte vragen of hulp zal een nummer en mailadres moeten worden opgezet en onderhouden. Wanneer dit niet wordt gedaan kan het andere bedrijfsprocessen van Impact IOT Solutions in de weg zitten. 
 
 **7. Design Thinking proces bij het ontwerpen van de HomeCube**
 
 Bij het ontwerpen van de HomeCube is gebruik gemaakt van het Design Thinking model. Dit model is ook behandeld in de les van Smart Indsutry. Het Model biedt handvatten voor het ontwerpen en uitwerken van een nieuw prototype zoals de HomeCube. Dit model past erg goed bij de opleiding Smart Industry doordat het je op meerdere perspectieven laat kijken naar oplossingen. Het proces ontwerpproces van de HomeCube verliep niet erg goed naar onze mening. het model geeft duidelijk inzicht in het pijnpunt van deze opdracht en wil ik daarom ook graag aanhalen.
 
 Het design thinking model bestaat de volgende fases (The 5 Stages in the Design Thinking Process, 2022):
-- Empathize (Achterhalen behoeftes eindgebruiker)
-- Define (Formuleren behoeftes eindgebruiker)
-- Ideate (Overkom obstakels en bedenk ideeën)
-- Prototype (Kom met een prototype)
-- Test (Test het prototype) 
+1 - Empathize (Achterhalen behoeftes eindgebruiker)
+2 - Define (Formuleren behoeftes eindgebruiker)
+3 - Ideate (Overkom obstakels en bedenk ideeën)
+4 - Prototype (Kom met een prototype)
+5 - Test (Test het prototype) 
 
 Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. We hadden de Empathize en Define stappen goed op papier staan en konden een duidelijke omschrijving geven van het probleem. Echter, wisten we niet goed genoeg hoe we hier met de HomeCube een oplossing mee moesten bieden. Hierdoor belandde we tijdens het proces in een soort loop waarbij we iedere keer terug moesten naar de tekentafel, wat ons veel tijd heeft gekost. Hierdoor is het ook niet tot prototype gekomen. Dit heeft ook te maken met het feit dat door het wegvallen van Max we nog maar met twee over waren.
 
