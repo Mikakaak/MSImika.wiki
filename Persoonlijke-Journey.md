@@ -18,7 +18,7 @@ Hierbij viel mij op de minor Smart Industry en financieel advies particulier op.
 
 Ik heb gekozen voor de opleiding Smart Industry omdat ik graag meer wilde leren over de revolutie 4.o. Dit heeft voor mij de doorslag gegeven.
 
-**Dorlopen minor zelf**
+**Doorlopen minor zelf**
 
 Ik heb geprobeerd mijzelf actief op te stellen en andere te helpen. Toch heb ik gemerkt dat veel vakken zoals smart technology en smart connection mij niet liggen. Ik vond Smart start daarnaast een herhaling in het klein van wat ik eerder heb geleerd op het gebied van onderzoek doen.
 
