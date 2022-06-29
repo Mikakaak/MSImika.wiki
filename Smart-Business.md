@@ -76,6 +76,8 @@ Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. 
 **8. Positie in de keten**
 
 In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube had kunnen betekenen voor de positie in de keten. Deze zou namelijk sterk veranderen. 
+ 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="600" height="600" />
 
 Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Ruwe grondstoffen
