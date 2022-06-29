@@ -38,6 +38,8 @@ Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze be
 
 **6. Bedrijfsprocessen bij de HomeCube**
 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="400" />
+
 Management proces:
 
 - Visie, strategie en doelstelling voor de HomeCube
@@ -78,8 +80,6 @@ Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. 
 In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube had kunnen betekenen voor de positie in de keten. Deze zou namelijk sterk veranderen. 
  
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="600" height="600" />
-
-<img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="400" />
 
 Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Ruwe grondstoffen
