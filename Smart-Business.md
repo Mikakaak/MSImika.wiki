@@ -14,7 +14,6 @@ Het meest interessant vind ik de afbeelding die ik hieronder heb geplaats. Tijde
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202021-09-03%20at%2010.19.09.jpeg" alt="drawing" width="600" height="600" />
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="600" height="600" />
 
 **2. Lean canvas**
 
@@ -79,7 +78,7 @@ In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube ha
  
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="600" height="600" />
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="500" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="400" />
 
 Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Ruwe grondstoffen
