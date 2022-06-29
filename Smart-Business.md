@@ -14,6 +14,8 @@ Het meest interessant vind ik de afbeelding die ik hieronder heb geplaats. Tijde
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202021-09-03%20at%2010.19.09.jpeg" alt="drawing" width="600" height="600" />
 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="600" height="600" />
+
 **2. Lean canvas**
 
 Bij deze opdracht zijn we aan de gang gegaan met het lean canvas. Zoals je onder op de afbeelding kan zien hebben we zelf een lean canvas ingevuld. Dit hebben we gedaan voor het bedrijf AXA. Ik vind deze les erg leuk en zeer interessant. Ik vond Geert Rensen een erg goede workshop geven en heb hem ook persoonlijk vragen gesteld. Zo vroeg ik: wat hij dacht dat de grootste reden is dat veel projecten of veranderingen niet of niet goed slagen. Hij gaf daarbij aan dat hij dacht dat soms niet wordt nagedacht over het doel of de verbetering en dat het formuleren hiervan het aller belangrijkste is. 
