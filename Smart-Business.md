@@ -79,8 +79,6 @@ Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. 
 
 In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube had kunnen betekenen voor de positie in de keten. Deze zou namelijk sterk veranderen. 
  
-<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
-
 Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Ruwe grondstoffen
 - Mijnbedrijf
@@ -90,6 +88,9 @@ Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Eindgebruiker
 
 Nu is het zo dat eindgebruikers afhankelijk zijn van energieleveranciers voor hun energie behoeftes. Met de HomeCube worden deze energieleveranciers min of meer buitenspel gezet en de keten verkort. Deze trend zie je steeds meer, de kosten lopen namelijk op naarmate er meer schakels zijn van grondstof tot eindgebruiker. In deze case zorgt de HomeCube ervoor dat hij zelf regelt waar hij de energie voor een huishouden vandaan haalt. Dit zal meestal vanuit zon- of windenergie zijn en steeds minder vanuit het stroomnet. Hierdoor zal een energie leverancier een steeds minder belangrijke rol gaan spelen in de keten.
+
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
+
 
 Bronnen:
 - Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
