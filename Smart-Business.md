@@ -79,7 +79,7 @@ In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube ha
  
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="600" height="600" />
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="600" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="500" />
 
 Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Ruwe grondstoffen
