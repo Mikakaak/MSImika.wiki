@@ -62,7 +62,7 @@ Uitleg: Veel faciliteiten zoals vesting of personeel zijn al aanwezig binnen Imp
 
 Bij het ontwerpen van de HomeCube is gebruik gemaakt van het Design Thinking model. Dit model is ook behandeld in de les van Smart Indsutry. Het Model biedt handvatten voor het ontwerpen en uitwerken van een nieuw prototype zoals de HomeCube. Dit model past erg goed bij de opleiding Smart Industry doordat het je op meerdere perspectieven laat kijken naar oplossingen. Het proces ontwerpproces van de HomeCube verliep niet erg goed naar onze mening. het model geeft duidelijk inzicht in het pijnpunt van deze opdracht en wil ik daarom ook graag aanhalen.
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/nr.-3.png" alt="drawing" width="600" height="600" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/nr.-3.png" alt="drawing" width="600" height="300" />
 
 Het design thinking model bestaat de volgende fases (The 5 Stages in the Design Thinking Process, 2022):
 - Empathize (Achterhalen behoeftes eindgebruiker)
