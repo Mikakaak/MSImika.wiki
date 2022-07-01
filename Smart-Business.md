@@ -93,11 +93,13 @@ Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Koper
 - Eindgebruiker
 
-Nu is het zo dat eindgebruikers afhankelijk zijn van energieleveranciers voor hun energie behoeftes. Met de HomeCube worden deze energieleveranciers min of meer buitenspel gezet en de keten verkort. Deze trend zie je steeds meer, de kosten lopen namelijk op naarmate er meer schakels zijn van grondstof tot eindgebruiker. In deze case zorgt de HomeCube ervoor dat hij zelf regelt waar hij de energie voor een huishouden vandaan haalt. Dit zal meestal vanuit zon- of windenergie zijn en steeds minder vanuit het stroomnet. Hierdoor zal een energie leverancier een steeds minder belangrijke rol gaan spelen in de keten.
+Nu is het zo dat eindgebruikers afhankelijk zijn van energieleveranciers voor hun energie behoeftes. Met de HomeCube worden deze energieleveranciers min of meer buitenspel gezet en de keten verkort. Deze trend zie je steeds meer, de kosten lopen namelijk op naarmate er meer schakels zijn van grondstof tot eindgebruiker. In deze case zorgt de HomeCube ervoor dat hij zelf regelt waar hij de energie voor een huishouden vandaan haalt. Dit zal meestal vanuit zon- of windenergie zijn en steeds minder vanuit het stroomnet. Hierdoor zal een energie leverancier een steeds minder belangrijke rol gaan spelen in de keten. Zoals op de afbeelding te zien zal de HomeCube het stroomnet nog gebruiken als backup. In de toekomst wanneer duurzame energiebronnen verder worden ontwikkeld zal het stroomnet niet meer worden gebruikt. Doordat huishoudens dan zelfvoorzienend zijn veranderd de hele stroomvoorzieningsketen.
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Tosca%20Blue%20Minimalist%20Chart%20Team%20Organization%20Presentation%20Graphs.jpg" alt="drawing" width="350" height="300" />
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Tosca%20Blue%20Minimalist%20Chart%20Team%20Organization%20Presentation%20Graphs%20(1).jpg" alt="drawing" width="350" height="300" />
+
+
 
 Bronnen:
 - Bedrijfsprocessen: voorbeelden en uitleg. (z.d.). AFAS Software. Geraadpleegd op 22 juni 2022, van https://www.afas.nl/blog/bedrijfsprocessen-voorbeelden-uitleg#introductie
