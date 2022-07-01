@@ -61,6 +61,7 @@ Ondersteunende proces:
 Uitleg: Veel faciliteiten zoals vesting of personeel zijn al aanwezig binnen Impact IOT Solutions. Echter, geldt dat niet service en support. Voor gerichte vragen of hulp zal een nummer en mailadres moeten worden opgezet en onderhouden. Wanneer dit niet wordt gedaan kan het andere bedrijfsprocessen van Impact IOT Solutions in de weg zitten. 
 
 **7. Design Thinking proces bij het ontwerpen van de HomeCube**
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
 
 Bij het ontwerpen van de HomeCube is gebruik gemaakt van het Design Thinking model. Dit model is ook behandeld in de les van Smart Indsutry. Het Model biedt handvatten voor het ontwerpen en uitwerken van een nieuw prototype zoals de HomeCube. Dit model past erg goed bij de opleiding Smart Industry doordat het je op meerdere perspectieven laat kijken naar oplossingen. Het proces ontwerpproces van de HomeCube verliep niet erg goed naar onze mening. het model geeft duidelijk inzicht in het pijnpunt van deze opdracht en wil ik daarom ook graag aanhalen.
 
@@ -88,8 +89,6 @@ Een productieketen ziet er vaak als volgt uit (Bogaerts, z.d.):
 - Eindgebruiker
 
 Nu is het zo dat eindgebruikers afhankelijk zijn van energieleveranciers voor hun energie behoeftes. Met de HomeCube worden deze energieleveranciers min of meer buitenspel gezet en de keten verkort. Deze trend zie je steeds meer, de kosten lopen namelijk op naarmate er meer schakels zijn van grondstof tot eindgebruiker. In deze case zorgt de HomeCube ervoor dat hij zelf regelt waar hij de energie voor een huishouden vandaan haalt. Dit zal meestal vanuit zon- of windenergie zijn en steeds minder vanuit het stroomnet. Hierdoor zal een energie leverancier een steeds minder belangrijke rol gaan spelen in de keten.
-
-<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Tosca%20Blue%20Minimalist%20Chart%20Team%20Organization%20Presentation%20Graphs.jpg" alt="drawing" width="350" height="300" />
 
