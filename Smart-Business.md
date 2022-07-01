@@ -32,7 +32,7 @@ Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor
 
 **5. Slimme HomeCube oplossing**
 
-Smart Industry bestaat uit vele richtingen, zoals op de afbeelding hieronder te zien. Voor het bedrijf Impact IOT Solutions hebben ik en Thomas aan een project genaamd HomeCube gewerkt. De HomeCube is een slimme oplossing om de energiebehoefte van een huishouden zo efficiënt mogelijk te gebruiken. 
+Smart Industry bestaat uit vele richtingen, zoals op de afbeelding hieronder te zien. Voor het bedrijf Impact IOT Solutions hebben ik en Thomas aan een project genaamd HomeCube gewerkt. De HomeCube is een slimme oplossing om de energiebehoefte van een huishouden zo efficiënt mogelijk te gebruiken. Zoals op de afbeelding weergegeven is dit één van de vele trends van de industriele revolutie 4.0 zoals Smart Industry ook wel wordt genoemd.
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
 
