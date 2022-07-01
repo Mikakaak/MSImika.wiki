@@ -32,6 +32,8 @@ Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor
 
 **5. Slimme HomeCube oplossing**
 
+Smart Industry bestaat uit vele richtingen, zoals op de afbeelding hieronder te zien. Voor het bedrijf Impact IOT Solutions hebben ik en Thomas aan een project genaamd HomeCube gewerkt. De HomeCube is een slimme oplossing om de energiebehoefte van een huishouden zo efficiënt mogelijk te gebruiken. 
+
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
 
 **6. Bedrijfsprocessen**
@@ -78,9 +80,6 @@ Het design thinking model bestaat de volgende fases (The 5 Stages in the Design 
 - Test (Test het prototype) 
 
 Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. We hadden de Empathize en Define stappen goed op papier staan en konden een duidelijke omschrijving geven van het probleem. Echter, wisten we niet goed genoeg hoe we hier met de HomeCube een oplossing mee moesten bieden. Hierdoor belandde we tijdens het proces in een soort loop waarbij we iedere keer terug moesten naar de tekentafel, wat ons veel tijd heeft gekost. Hierdoor is het ook niet tot prototype gekomen. Dit heeft ook te maken met het feit dat door het wegvallen van Max we nog maar met twee over waren.
-
-<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
-
 
 **9. Positie in de keten**
 
