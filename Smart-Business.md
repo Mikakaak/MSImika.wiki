@@ -28,14 +28,13 @@ Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier late
 
 Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor Impact IOT Solutions. Hieronder op de afbeelding is het resultaat te zien. het model waar we mee gewerkt hebben heet het TOM model.
 
-**5. Slimme HomeCube oplossing**
-
-
 <img src="https://github.com/Mikakaak/MSImika/blob/main/e7573feb-5e8d-4a4d-9c77-e08d85c7dc45.jpg" alt="drawing" width="880" height="566" />
 
-**6. Bedrijfsprocessen**
+**5. Slimme HomeCube oplossing**
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
+
+**6. Bedrijfsprocessen**
 
 Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het bedrijf een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Management processen (besturende), Primaire processen (operationele) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.). Onder management processen vallen alle bestuurlijke activiteiten zoals plannen, controleren, evalueren en bijsturen. Het primaire proces beschrijft vaak het Productproces of de dienstverlening. Voor een productproces kan gedacht worden aan productontwerp of distributie, voor een dienstverlening kan deze bestaan uit een intake of behandeling. Tot slot zijn er de ondersteunende processen. Deze bestaan vaak uit het ondersteunen van de primaire processen en indirect ook de management processen. Hierbij kan worden gedacht aan faciliteiten zoals vesteging, personeel of financiën. 
 
