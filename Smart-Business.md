@@ -28,9 +28,14 @@ Ik vond de presentatie van Ilke erg leuk. Ze heeft mij op een andere manier late
 
 Tijdens de presentatie van Paul Kanis zijn we verder gegaan met de opdracht voor Impact IOT Solutions. Hieronder op de afbeelding is het resultaat te zien. het model waar we mee gewerkt hebben heet het TOM model.
 
+**5. Slimme HomeCube oplossing**
+
+
 <img src="https://github.com/Mikakaak/MSImika/blob/main/e7573feb-5e8d-4a4d-9c77-e08d85c7dc45.jpg" alt="drawing" width="880" height="566" />
 
-**5. Bedrijfsprocessen**
+**6. Bedrijfsprocessen**
+
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
 
 Een bedrijfsproces is in de basis een proces dat bestaat uit een herhalende keten van activiteiten. Deze is vaak gericht op de waarde die het bedrijf een klant kan bieden. We kennen drie soorten bedrijfsprocessen: Management processen (besturende), Primaire processen (operationele) en ondersteunende processen (Bedrijfsprocessen: voorbeelden en uitleg, z.d.). Onder management processen vallen alle bestuurlijke activiteiten zoals plannen, controleren, evalueren en bijsturen. Het primaire proces beschrijft vaak het Productproces of de dienstverlening. Voor een productproces kan gedacht worden aan productontwerp of distributie, voor een dienstverlening kan deze bestaan uit een intake of behandeling. Tot slot zijn er de ondersteunende processen. Deze bestaan vaak uit het ondersteunen van de primaire processen en indirect ook de management processen. Hierbij kan worden gedacht aan faciliteiten zoals vesteging, personeel of financiën. 
 
@@ -38,7 +43,7 @@ Voor het project HomeCube van Impact IOT Solutions Kan als voorbeeld ook deze be
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Process_map.drawio.png" alt="drawing" width="600" height="400" />
 
-**6. Bedrijfsprocessen bij de HomeCube**
+**7. Bedrijfsprocessen bij de HomeCube**
 
 Management proces:
 
@@ -60,8 +65,7 @@ Ondersteunende proces:
 
 Uitleg: Veel faciliteiten zoals vesting of personeel zijn al aanwezig binnen Impact IOT Solutions. Echter, geldt dat niet service en support. Voor gerichte vragen of hulp zal een nummer en mailadres moeten worden opgezet en onderhouden. Wanneer dit niet wordt gedaan kan het andere bedrijfsprocessen van Impact IOT Solutions in de weg zitten. 
 
-**7. Design Thinking proces bij het ontwerpen van de HomeCube**
-<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
+**8. Design Thinking proces bij het ontwerpen van de HomeCube**
 
 Bij het ontwerpen van de HomeCube is gebruik gemaakt van het Design Thinking model. Dit model is ook behandeld in de les van Smart Indsutry. Het Model biedt handvatten voor het ontwerpen en uitwerken van een nieuw prototype zoals de HomeCube. Dit model past erg goed bij de opleiding Smart Industry doordat het je op meerdere perspectieven laat kijken naar oplossingen. Het proces ontwerpproces van de HomeCube verliep niet erg goed naar onze mening. het model geeft duidelijk inzicht in het pijnpunt van deze opdracht en wil ik daarom ook graag aanhalen.
 
@@ -76,7 +80,10 @@ Het design thinking model bestaat de volgende fases (The 5 Stages in the Design 
 
 Tijdens het proces van de HomeCube liepen ik en Thomas vast bij de ideate fase. We hadden de Empathize en Define stappen goed op papier staan en konden een duidelijke omschrijving geven van het probleem. Echter, wisten we niet goed genoeg hoe we hier met de HomeCube een oplossing mee moesten bieden. Hierdoor belandde we tijdens het proces in een soort loop waarbij we iedere keer terug moesten naar de tekentafel, wat ons veel tijd heeft gekost. Hierdoor is het ook niet tot prototype gekomen. Dit heeft ook te maken met het feit dat door het wegvallen van Max we nog maar met twee over waren.
 
-**8. Positie in de keten**
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
+
+
+**9. Positie in de keten**
 
 In het hoofdstuk positie in de keten wil ik graag beschrijven wat de HomeCube had kunnen betekenen voor de positie in de keten. Deze zou namelijk sterk veranderen. 
  
