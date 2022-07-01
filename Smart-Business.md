@@ -91,9 +91,7 @@ Nu is het zo dat eindgebruikers afhankelijk zijn van energieleveranciers voor hu
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="300" height="300" />
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/Tosca%20Blue%20Minimalist%20Chart%20Team%20Organization%20Presentation%20Graphs%20(2).pdf" alt="drawing" width="300" height="300" />
-
-<img src="https://github.com/Mikakaak/MSImika/blob/main/Tosca%20Blue%20Minimalist%20Chart%20Team%20Organization%20Presentation%20Graphs.jpg" alt="drawing" width="300" height="300" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Tosca%20Blue%20Minimalist%20Chart%20Team%20Organization%20Presentation%20Graphs.jpg" alt="drawing" width="350" height="300" />
 
 
 Bronnen:
