@@ -1,9 +1,6 @@
-### Smart Start
-
 ### Maakt Artificial intelligence binnenkort jouw huiswerk?
 
 **Voorwoord**
-
 Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het leukste om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunne worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. 
 
 Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Maakt Artificial intelligence binnenkort jouw huiswerk?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten. 
