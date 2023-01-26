@@ -1,13 +1,12 @@
 ### Smart Start
 
-Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het leukste om deze over de toekomst van een nieuw business model te doen. Ik heb hiervoor gekozen omdat ik tijdens mijn onderzoek voor Impact IOT Solutions veel interessante dingen heb geleerd over elektriciteit en verlichting van een huis. Daarnaast heeft dit aspect van Smart Industry een sterk raakvlak met mijn opleiding. 
-
-
-### Kopen bedrijven in de toekomst licht in plaats van lampen?
+### Maakt Artificial intelligence binnenkort jouw huiswerk?
 
 **Voorwoord**
 
-Het klinkt misschien gek, want ligt kan je toch helemaal niet kopen? Maar de Smart Industrie revolutie gaat gepaard met nieuwe business modellen. In dit onderzoek ga ik onderzoeken hoe een businessmodel eruit zou kunnen zien van een bedrijf dat licht verkoopt in plaats van lampen. Ik zal hierbij ook ingaan op de praktische uitvoeren. De focus zal ook liggen op de value proposition van het lean canvas. Het lean canvas zal lijdend zijn bij het onderzoek.
+Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het leukste om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunne worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. 
+
+Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Maakt Artificial intelligence binnenkort jouw huiswerk?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten. 
 
 **Inhoudsopgave**
 
