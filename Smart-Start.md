@@ -1,7 +1,8 @@
 ### Maakt Artificial intelligence binnenkort jouw huiswerk?
 
 **Voorwoord**
-Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het leukste om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunne worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. 
+
+Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunne worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. 
 
 Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Maakt Artificial intelligence binnenkort jouw huiswerk?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten. 
 
@@ -9,56 +10,47 @@ Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial int
 
  - Hoofd- en deelvragen
  - Verantwoording van de onderzoeksmethode
- - Hoe ziet de casus eruit?
- - Hoe zou een business model canvas van dit bedrijf eruit zien?
- - Wat is de toegevoegde waarde van dit bedrijf?
- - Welke bedrijven zouden hier baat bij hebben?
- - Is het waarschijnlijk dat bedrijven in de toekomst gebruik zullen maken van dit business model?
- - conclusie
+ - Wat is een AI chatbot?
+ - Hoe worden AI chatbots door jongeren ingezet?
+ - Wat kan het gebruik van AI chatbots voor negatieve gevolgen hebben voor de ontwikkeling van jongeren?
+ - Welke voordelen kunnen AI chatbots hebben op het onderwijs?
+ - Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
 
 
 **Hoofd- en deelvragen**
 
-1. Hoe ziet de casus eruit?
-
-2. Hoe zou een business model canvas van deze casus eruit zien?
-
-3. Wat is de toegevoegde waarde van dit bedrijf? 
-
-4. Welke bedrijven zouden hier baat bij hebben?
-
-5. Is het waarschijnlijk dat bedrijven in de toekomst gebruik zullen maken van dit business model?
+1. Wat is een AI chatbot?
+2. Hoe worden AI chatbots door jongeren ingezet?
+3. Wat kan het gebruik van AI chatbots voor negatieve gevolgen hebben voor de ontwikkeling van jongeren?
+4. Welke voordelen kunnen AI chatbots hebben op het onderwijs?
+5. Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
 
 
 **Verantwoording van de onderzoeksmethode**
 
- 1. Hoe ziet de casus eruit?
+ 1. Wat is een AI chatbot?
 Deskresearch (Kwalitatief)
- 2. Hoe zou een business model canvas van dit bedrijf eruit zien?
+ 2. Hoe worden AI chatbots door jongeren ingezet?
 Deskresearch (kwalitatief)
- 3. Wat is de toegevoegde waarde van dit bedrijf?
+ 3. Wat kan het gebruik van AI chatbots voor negatieve gevolgen hebben voor de ontwikkeling van jongeren?
 Deskresearch (Kwalitatief)
- 4. Welke bedrijven zouden hier baat bij hebben?
+ 4. Welke voordelen kunnen AI chatbots hebben op het onderwijs?
 Deskresearch (kwalitatief), Persoonlijke communicatie (Kwalitatief)
- 5. Is het waarschijnlijk dat bedrijven in de toekomst gebruik zullen maken van dit business model?
+ 5. Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
 Deskresearch (Kwalitatief)
 
 
-## Hoe ziet de casus eruit?
+## Wat is een AI chatbot?
 
-In deze paragraaf zal worden ingegaan op hoe de casus er uit ziet. In deze casus gaat het erom dat een bedrijf betaald voor de verlichting van zijn bedrijf en zelf niet meer verantwoordelijk is voor het licht in het gebouw. Hierdoor wordt een bedrijf ontzorgt. 
+De oorsprong van AI chatbot ligt bij het bedrijfsleven. Chatbots werden gebruikt als klantenservice. Klantenservice, en met name vragen beantwoorden, kost bedrijven veel geld en middelen. Dit allemaal zonder dat het bedrijven geld oplevert. Door geautomatiseerde chatbots die automatisch een antwoord sturen op de meest gestelde vragen kan veel tijd een geld bespaard worden. Eerst waren deze chatbots vrij simpel met een strak geregisseerde dialoog. Op elke vraag kwam een voorgeprogrammeerd antwoord, die altijd hetzelfde was. Deze vorm van chatbots worden ook wel Rule-based chatbots of IFFFT Bots genoemd.
 
-Het business idee bestaat uit een dienst die wordt aangeboden. Een bedrijf leased lampen voor in het gebouw. Dit levert de volgende voordelen op:
-- Doordat de lampen worden geleased, kan met een kleinere investering toch het gebouw worden voorzien van duurzamere en energie zuinigere lampen.
-- Er is geen conciërge nodig die lampen verwisseld, Dit wordt gedaan vanuit een service.
-- Door te monitoren of lampen kapot gaan, kunnen lampen sneller worden vervangen voordat het mensen opmerkt.
+Deze chatbots werden steeds slimmer en beter. Door het toepassing van Machine learning en artificial intellegence, leren deze chatbots van zichzelf en het internet. Deze zijn dus niet van te voren geprogrammeerd, maar halen hun informatie uit alles wat zij kunnen vinden op het internet. Daarnaast leren deze chatbots ook van zichzelf en optimaliseert deze zijn antwoorden. Dit is de zogeheten AI-bot die nu ook steeds meer gebruikt wordt door jongeren.
 
-Dit monitoren kan op verschillende wijzen worden gedaan. Zo kunnen bewaking camera's, zo worden geprogrammeerd dat deze een sein geven wanneer een lamp word gesignaleerd die het niet doet. Daarnaast kan ook het stroomverbruik worden gemeten of deze gelijk is. Mocht een lamp het niet doen dan verbruikt deze namelijk ook geen stroom.
-
+Zoals net genoemd, worden AI bots steeds vaker gebruikt door jongeren. 
 
 ## Hoe zou een business model canvas van deze casus eruit zien?
 
-Om een duidelijk beeld te geven hoe de casus eruit ziet zal in deze deelvraag een lean canvas worden gemaakt. Hieruit kan overzichtelijk worden opgemaakt wat de voordelen kunnen zijn. Het lean canvas zal worden gemaakt op basis van het bedrijf dat deze dienst aanbiedt. Onder dit lean canvas zullen de belangrijkste aspecten verder worden uitgelicht. 
+
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/WhatsApp%20Image%202022-01-25%20at%2023.59.43.jpeg" alt="drawing" width="900" height="414" />
 _Figuur 1_
