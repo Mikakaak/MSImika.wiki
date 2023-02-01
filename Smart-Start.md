@@ -5,7 +5,7 @@
 
 **Voorwoord** 
 
-Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Dit heeft zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
+Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod zijn gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Dit heeft zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
 
 Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten.
 
@@ -74,15 +74,15 @@ Afhankelijkheid van technologie: Jongeren kunnen afhankelijk worden van AI chatb
 
 ## Welke voordelen kunnen AI chatbots hebben op het onderwijs?
 
-Tot nu toe wordt vooral gezocht naar oplossingen om gemaakte stukken van AI chatbots te herkennen. Dit is echter lastig, omdat plagiaatprogramma's niet werken. Ook is geprobeerd te verplichten om alleen recente bronnen te gebruiken, omdat AI chatbots vaak alleen bronnen gebruiken die ouder zijn dan 2 jaar (Tweakers, 2023). Onderwijsinstelling VU schrijft in een statement op haar website bijvoorbeeld het volgende: "De VU begrijpt dat het verbieden van het gebruik van ChatGPT zinloos is en dat dergelijke software bovendien steeds beter zal worden. Het VU beleidsteam adviseert te onderzoeken hoe de chatbot betekenisvol ingezet kan worden in het onderwijs". 
-
-Het verbieden lijkt dus zinloos. Daarom wordt ook gekeken naar hoe deze technologie kan worden gebruikt om het onderwijs te verbeteren.
-
-Naast vele nadelen kan het gebruik van IA chatbots ook voordelen met zich meebrengen. Denk bijvoorbeeld aan de mobiel in de klas. Naast nadelen zoals afleiding wordt de mobiel ook steeds meer gebruikt voor interactieve lessen met spelletjes zoals kahoot. 
-
+Uiteraard wordt ook gekeken hoe deze technologie kan worden gebruikt om het onderwijs te verbeteren. Onderwijsinstellingen zijn de mogelijkheden volop aan het onderzoeken. Veel onderwijsinstellingen hebben op dit moment nog geen beleid voor het gebruik van AI chatbots, laat staan dat zij al hebben nagedacht over hoe dit in het huidige onderwijs geïmplementeerd zou kunnen worden. Volgens ChatGPT zelf kan hun tool met name tijdswinst opleveren. Denk aan het maken van een samenvatting. Met behulp van AI kan in minuten het hele internet worden afgestruind voor de meest complete en uitgebreide samenvattingen. Dit geld overigens niet alleen voor geschreven tekst maar in de toekomst ook voor video's. Volgens ChatGPT zou het in de toekomst zelfs mogelijk moeten zijn om hele cursussen te genereren (HvanA, 2023). Het lijkt er dus op dat de voordelen van het AI Chabot gebruik met name zullen zitten in de manier van informatie zoeken, verwerken en toetsen in het onderwijs. 
 
 ## Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
 
+Tot nu toe wordt vooral gezocht naar oplossingen om gemaakte stukken van AI chatbots te herkennen. Dit is echter lastig, omdat plagiaatprogramma's niet werken (telegraaf, 2022). De bedrijven achter de AI chatbots zien dit ook en zijn zelf bezig met tools die gemaakte stukken door AI bots moeten herkennen. Ook is geprobeerd te verplichten om alleen recente bronnen te gebruiken, omdat AI chatbots vaak alleen bronnen gebruiken die ouder zijn dan 2 jaar (Tweakers, 2023). De vrije Universiteit in Amsterdam schrijft in een statement op haar website het volgende: "De VU begrijpt dat het verbieden van het gebruik van ChatGPT zinloos is en dat dergelijke software bovendien steeds beter zal worden. Het VU beleidsteam adviseert te onderzoeken hoe de chatbot betekenisvol ingezet kan worden in het onderwijs". 
+
+Op zeer korte termijn kan het betekenen dat studenten meer toetsen op papier zullen moeten maken. Dit is nu al het geval in Australië (HvanA, 2023). Ook zal snel vanuit onderwijsinstellingen een beleid volgen hoe zij tegenover deze technologische ontwikkeling van AI staan. 
+
+Op langere termijn zal Ai volgens docenten van de Hogeschool van Amsterdam ongetwijfeld zijn intrede maken in het onderwijs. Zij denken dat AI chatbots een technologische ontwikkeling is die de manier van leren en ook wat we in de toekomst op scholen zullen leren blijvend gaat veranderen. Hiervoor gebruiken zij het voorbeeld van een rekenmachine. Moeilijke sommen worden door de meeste mensen gewoon opgelost door het gebruik van een rekenmachine. Daarom krijgen scholieren op het voortgezet onderwijs ook les in het gebruik van een rekenmachine. Het is dus aannemelijk dat er binnen het onderwijs in de toekomst les wordt gegeven over hoe een AI chatbot het beste gebruikt kan worden.
 
 ## Conclusie
 
@@ -107,6 +107,10 @@ https://www.vosabb.nl/kamervragen-over-gebruik-chatgpt/
 
 - Tweakers.nl
 https://tweakers.net/nieuws/205614/nederlandse-docenten-denken-na-over-methodes-tegen-gebruik-chatgpt.html
+
+- HvanA.nl
+https://hvana.nl/lees/50118/vaarwel-geschreven-scriptie-chatgpt-is-wake-up-call-voor-hoger-onderwijs
+
 
 
 
