@@ -1,6 +1,6 @@
 ### Wat zijn de gevolgen van AI chatbots op het schoolwerk van jongeren?
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/chatgpt.jpeg" alt="drawing" width="270" height="480" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/chatgpt.jpeg" alt="drawing" width="900" height="560" />
 
 **Voorwoord** 
 
