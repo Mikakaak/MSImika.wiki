@@ -3,13 +3,13 @@
 <img src="https://github.com/Mikakaak/MSImika/blob/main/chatgpt.jpeg" alt="drawing" width="900" height="560" />
 
 
-**Voorwoord** 
+## Voorwoord
 
 Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod zijn gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Dit heeft zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
 
 Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten.
 
-**Inhoudsopgave**
+## Inhoudsopgave
 
  - Hoofd- en deelvragen
  - Verantwoording van de onderzoeksmethode
@@ -20,7 +20,7 @@ Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial int
  - Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
 
 
-**Hoofd- en deelvragen**
+## Hoofd- en deelvragen
 
 1. Wat is een AI chatbot?
 2. Hoe worden AI chatbots door jongeren ingezet?
@@ -29,7 +29,7 @@ Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial int
 5. Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
 
 
-**Verantwoording van de onderzoeksmethode**
+## Verantwoording van de onderzoeksmethode
 
  1. Wat is een AI chatbot?
 Deskresearch (Kwalitatief)
