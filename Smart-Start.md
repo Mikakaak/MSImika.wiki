@@ -51,7 +51,7 @@ Deze chatbots werden steeds slimmer en beter. Door het toepassing van Machine le
 Zoals net genoemd, worden AI bots steeds vaker gebruikt door jongeren. Doordat de simpele chatbots nu doorontwikkeld zijn tot AI chatbots kunnen deze worden gebruikt om verslagen of huiswerk te laten maken. Doordat de Chatbots zelf zijn informatie zoekt en verwerkt, werken plagiaat controles niet op de door deze bot gemaakte verslagen. Iets wat bij de oude vorm van Base-ruled dus wel het geval zou zijn. Door onder andere het promoten in social media worden deze AI chatbots steeds meer populairder onder jongeren en daarmee ook steeds meer gebruikt (Telegraaf, 2022).
 
 ## Hoe worden AI chatbots door jongeren ingezet?
-
+<img src="https://github.com/Mikakaak/MSImika/blob/main/chattgpt.jpg" alt="drawing" width="800" height="420" />
 De meest gebruikte AI chatbot onder jongeren is ChatGPT. Dit komt door het gebruiksgemak en de makkelijke toepassingen die gedaan kunnen worden. Bij het beginscherm van ChatGPT kan je meteen je vraag op opdracht typen en rolt er binnen een minuut een verslag of antwoord uit. Het is zelfs mogelijk om een maximaal aantal woorden in te geven of onderwerpen aan te geven die je in je antwoord wil hebben verwerkt. Het is zelfs mogelijk om de bot bronvermelding te laten toevoegen. Hierdoor kan de output van ChatGPT direct worden gekopieerd en direct worden ingeleverd (Telegraaf, 2022).
 
 ## Wat kan het gebruik van AI chatbots voor negatieve gevolgen hebben voor de ontwikkeling van jongeren?
