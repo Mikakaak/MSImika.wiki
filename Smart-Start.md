@@ -1,4 +1,4 @@
-### Wat zijn de gevolgen van AI chatbots op het schoolwerk van jongeren?
+### Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/chatgpt.jpeg" alt="drawing" width="900" height="560" />
 
