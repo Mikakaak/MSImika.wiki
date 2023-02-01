@@ -90,7 +90,6 @@ Op langere termijn zal Ai volgens docenten van de Hogeschool van Amsterdam onget
 
 ## Bronnenlijst 
 
-
 - Marketing.com
 https://markating.nl/wat-is-een-chatbot/#:~:text=Chatbots%20werken%20als%20volgt%3B%20de,belangrijk%20onderdeel%20van%20een%20chatbot.
 
@@ -111,6 +110,9 @@ https://tweakers.net/nieuws/205614/nederlandse-docenten-denken-na-over-methodes-
 
 - HvanA.nl
 https://hvana.nl/lees/50118/vaarwel-geschreven-scriptie-chatgpt-is-wake-up-call-voor-hoger-onderwijs
+
+- BNR.nl
+https://www.bnr.nl/nieuws/technologie/10500809/chatgpt-kaapt-onderwijs-hoe-moeten-scholen-ermee-omgaan
 
 
 
