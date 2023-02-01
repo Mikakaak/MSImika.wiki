@@ -2,6 +2,7 @@
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/chatgpt.jpeg" alt="drawing" width="900" height="560" />
 
+
 **Voorwoord** 
 
 Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Dit heeft zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
