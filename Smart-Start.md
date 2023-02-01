@@ -7,7 +7,7 @@
 
 Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Dit heeft zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
 
-Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van AI chatbots op het schoolwerk van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten.
+Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten.
 
 **Inhoudsopgave**
 
@@ -78,7 +78,7 @@ Tot nu toe wordt vooral gezocht naar oplossingen om gemaakte stukken van AI chat
 
 Het verbieden lijkt dus zinloos. Daarom wordt ook gekeken naar hoe deze technologie kan worden gebruikt om het onderwijs te verbeteren.
 
- Naast vele nadelen kan het gebruik van IA chatbots ook voordelen met zich meebrengen. Denk bijvoorbeeld aan de mobiel in de klas. Naast nadelen zoals afleiding wordt de mobiel ook steeds meer gebruikt voor interactieve lessen met spelletjes zoals kahoot. 
+Naast vele nadelen kan het gebruik van IA chatbots ook voordelen met zich meebrengen. Denk bijvoorbeeld aan de mobiel in de klas. Naast nadelen zoals afleiding wordt de mobiel ook steeds meer gebruikt voor interactieve lessen met spelletjes zoals kahoot. 
 
 
 ## Hoe groot is de kans dat AI chatbots een vast deel gaan uitmaken van het onderwijs?
