@@ -1,5 +1,7 @@
 ### Wat zijn de gevolgen van AI chatbots op het schoolwerk van jongeren?
 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/f2888d3e-a49d-4141-8278-454bb438abf2.jpg" alt="drawing" width="270" height="480" />
+
 **Voorwoord** 
 
 Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod is gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots die gebruik maken van artificial intelligence kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Dit heeft zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
