@@ -45,7 +45,7 @@ Zoals net genoemd, worden AI bots steeds vaker gebruikt door jongeren. Doordat d
 
 De meest gebruikte AI chatbot onder jongeren is ChatGPT. Dit komt door het gebruiksgemak en de makkelijke toepassingen die gedaan kunnen worden. Bij het beginscherm van ChatGPT kan je meteen je vraag op opdracht typen en rolt er binnen een minuut een verslag of antwoord uit. Het is zelfs mogelijk om een maximaal aantal woorden in te geven of onderwerpen aan te geven die je in je antwoord wil hebben verwerkt. Het is zelfs mogelijk om de bot bronvermelding te laten toevoegen. Hierdoor kan de output van ChatGPT direct worden gekopieerd en direct worden ingeleverd (Telegraaf, 2022).
 
-Zoals eerder in de inleiding genoemd, zien jongeren het gebruik van AI chatbots voorbijkomen in met name Tiktok of Instagram. Deze filmpjes zijn viraal gegaan en zorgen ervoor dat de kennis hierover razendsnel verspreid onder jongeren. Ook ging het zo snel dat scholen beleid hebben kunnen vormen en het gebruik door de jongeren vaak onbestraft blijft. 
+Zoals eerder in het voorwoord benoemd, zien jongeren het gebruik van AI chatbots voorbijkomen in met name Tiktok of Instagram. Deze filmpjes zijn viraal gegaan en zorgen ervoor dat de kennis hierover razendsnel verspreid onder jongeren. Ook ging het zo snel dat scholen beleid hebben kunnen vormen en het gebruik door de jongeren vaak onbestraft blijft. 
 
 ## Wat kan het gebruik van AI chatbots voor negatieve gevolgen hebben voor de ontwikkeling van jongeren?
 
@@ -63,6 +63,7 @@ Verslechtering van de concentratie: AI chatbots kan leiden tot afleiding en een 
 
 - Afhankelijkheid van technologie: Jongeren kunnen afhankelijk worden van AI chatbots en minder interactie hebben met mensen in de echte wereld.
 
+Een aantal van deze negatieve invloeden lijken vergezocht en zullen alleen optreden bij veelvuldig gebruik en beperking van andere sociale contacten. Toch is het erg aannemelijk dat de afhankelijkheid van technologie toeneemt. Door werkstukken en verslagen te laten maken door AI chatbots verslechteren de onderzoek vaardigheden van jongeren en algemene kennis. Ook kan het ervoor zorgen dat jongeren minder kritisch worden en meer klakkeloos overnemen van internet.
 
 ## Welke voordelen kunnen AI chatbots hebben op het onderwijs?
 
@@ -74,10 +75,15 @@ Tot nu toe wordt vooral gezocht naar oplossingen om gemaakte stukken van AI chat
 
 Op zeer korte termijn kan het betekenen dat studenten meer toetsen op papier zullen moeten maken. Dit is nu al het geval in Australië (HvanA, 2023). Ook zal snel vanuit onderwijsinstellingen een beleid volgen hoe zij tegenover deze technologische ontwikkeling van AI staan. 
 
-Op langere termijn zal Ai volgens docenten van de Hogeschool van Amsterdam ongetwijfeld zijn intrede maken in het onderwijs. Zij denken dat AI chatbots een technologische ontwikkeling is die de manier van leren en ook wat we in de toekomst op scholen zullen leren blijvend gaat veranderen. Hiervoor gebruiken zij het voorbeeld van een rekenmachine. Moeilijke sommen worden door de meeste mensen gewoon opgelost door het gebruik van een rekenmachine. Daarom krijgen scholieren op het voortgezet onderwijs ook les in het gebruik van een rekenmachine. Het is dus aannemelijk dat er binnen het onderwijs in de toekomst les wordt gegeven over hoe een AI chatbot het beste gebruikt kan worden.
+Op langere termijn zal Ai volgens docenten van de Hogeschool van Amsterdam ongetwijfeld zijn intrede maken in het onderwijs. Zij denken dat AI chatbots een technologische ontwikkeling is die de manier van leren en ook wat we in de toekomst op scholen zullen leren blijvend gaat veranderen. Hiervoor gebruiken zij het voorbeeld van een rekenmachine. Moeilijke sommen worden door de meeste mensen gewoon opgelost door het gebruik van een rekenmachine. Daarom krijgen scholieren op het voortgezet onderwijs ook les in het gebruik van een rekenmachine. Het is dus aannemelijk dat er binnen het onderwijs in de toekomst les wordt gegeven over hoe een AI chatbot het beste gebruikt kan worden. Een belangrijk aspect hiervan zou kunnen zijn het kritisch beoordelen van bronnen waar Ai chatbots kun informatie vandaan halen.
 
 ## Conclusie
 
+Door de technologische ontwikkeling waarbij based-ruled chatbots worden vervangen door AI chatbots zien jongeren hun kan schoon. Door met name promotie op social media zien jongeren in hoe zij AI chatbots kunnen inzetten voor verslagen of huiswerk. Dit kan ongestraft, omdat scholen nog geen beleid hebben op dit gebied en ook plagiaatcontroles niet werken.
+
+Door het toenemende gebruik van AI chatbots komt het schoolwerk in gedrang. Gevolgen hiervan hangen sterk van van de mate van gebruik. Met namen de onderzoek vaardigheden en algemene kennis zullen lijden onder deze ontwikkeling. Toch kan het toenemende gebruik ook voordelen hebben. Hier doen onderwijsinstellingen nu ook volop onderzoek naar. Dankzij AI chatbots zullen jongeren in staat zijn om in minuten hele samenvattingen te genereren. Ook zal het in de toekomst mogelijk zijn dit toe te passen op video's. Zelfs hele cursussen kunnen in de toekomst gegenereerd worden. Het zal dus met namen de manier van informatie verzamelen en verwerken in positieve zin veranderen.
+
+De kans dat AI chatbots op den duur onderdeel gaan uitmaken van het onderwijs is groot. Dit wordt ook beaamd door docenten die aan geven deze technologische ontwikkeling niet tegengehouden kan worden. Onderwijsinstellingen doen nu al volop onderzoek naar de mogelijkheden. Het is aan te nemen dat AI chatbots als tool zullen worden gebruikt in het onderwijs. Lessen zullen dan gaan over de manier hoe een AI chatbot te gebruiken en kritisch te kijken naar de informatie die deze genereerd. 
 
 ## Bronnenlijst 
 
