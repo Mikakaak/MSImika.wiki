@@ -57,13 +57,13 @@ Onderzoek naar de negatieve gevolgen voor de ontwikkeling van jongeren is er nog
 
 - Verslechtering van de privacy: Jongeren kunnen zich onveilig voelen wanneer ze praten met AI chatbots, omdat hun gesprekken vaak worden opgenomen of gedeeld met derden.
 
-Verslechtering van de concentratie: AI chatbots kan leiden tot afleiding en een verslechtering van de concentratie bij jongeren.
+- Verslechtering van de concentratie: AI chatbots kan leiden tot afleiding en een verslechtering van de concentratie bij jongeren.
 
 - Gebrek aan sociale vaardigheden: Jongeren die vaak gebruik maken van AI chatbots, kunnen minder vaardig worden in het communiceren met andere mensen in de echte wereld.
 
 - Afhankelijkheid van technologie: Jongeren kunnen afhankelijk worden van AI chatbots en minder interactie hebben met mensen in de echte wereld.
 
-Een aantal van deze negatieve invloeden lijken vergezocht en zullen alleen optreden bij veelvuldig gebruik en beperking van andere sociale contacten. Toch is het erg aannemelijk dat de afhankelijkheid van technologie toeneemt. Door werkstukken en verslagen te laten maken door AI chatbots verslechteren de onderzoek vaardigheden van jongeren en algemene kennis. Ook kan het ervoor zorgen dat jongeren minder kritisch worden en meer klakkeloos overnemen van internet.
+Een aantal van deze negatieve invloeden lijken vergezocht en zullen alleen optreden bij veelvuldig gebruik en beperking van andere sociale contacten. Toch is het erg aannemelijk dat de afhankelijkheid van technologie toeneemt. Door werkstukken en verslagen te laten maken door AI chatbots verslechteren de onderzoek vaardigheden van jongeren en algemene kennis. Ook kan het ervoor zorgen dat jongeren minder kritisch worden en meer klakkeloos overnemen van het internet.
 
 ## Welke voordelen kunnen AI chatbots hebben op het onderwijs?
 
