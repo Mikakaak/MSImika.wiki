@@ -11,7 +11,7 @@
        <h5>Vakken</h5>
        <ul>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Me">Smart Me</a></li> 
-          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Start">Smart Research</a></li>
+          <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Research">Smart Research</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Communication">Smart Communication</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Technology">Smart Technology</a></li>
           <li><a href="https://github.com/Mikakaak/MSImika/wiki/Smart Business">Smart Business</a></li>
