@@ -26,5 +26,6 @@ Ik heb geprobeerd mijzelf actief op te stellen en andere te helpen. Toch heb ik 
 
 Ondanks dat veel vakken van de minor mij niet zo lagen heb ik erg veel geleerd. Het meeste heb ik geleerd van de vele gastcolleges die ik als zeer leuk heb ervaren. Daarnaast heb ik tijdens de minor mijn netwerk kunnen uitbreiden.
 
+### SWOT
 
 
