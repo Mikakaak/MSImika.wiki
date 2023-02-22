@@ -28,4 +28,5 @@ Ondanks dat veel vakken van de minor mij niet zo lagen heb ik erg veel geleerd. 
 
 ### SWOT
 
+Naast de journey heb ik ook een SWOT-analyse opgesteld. Deze bevat de volgende onderwerpen: Kansen, uitdagingen,
 
