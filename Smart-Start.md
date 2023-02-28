@@ -92,6 +92,9 @@ Ondanks dat deze nieuwe ontwikkelingen en oplossingen nog in de kinderschoenen s
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Naamloze%20presentatie.jpg" alt="drawing" width="960" height="540" />
 
+## Communicatie
+In het hoofdstuk communicatie wil ik inzoomen op hoe de doelgroep te bereiken die in het lean canvas is weergegeven. Dit is namenlijk de STAP-subsidie gebruikers die meer willen leren over het gebruik van AI chatbots. Daarnaast is ook gekozen voor een doelgroep 
+
 ## Bronnenlijst 
 
 - Marketing.com
