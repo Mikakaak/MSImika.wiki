@@ -26,7 +26,19 @@ Ik heb geprobeerd mijzelf actief op te stellen en andere te helpen. Toch heb ik 
 
 Ondanks dat veel vakken van de minor mij niet zo lagen heb ik erg veel geleerd. Het meeste heb ik geleerd van de vele gastcolleges die ik als zeer leuk heb ervaren. Daarnaast heb ik tijdens de minor mijn netwerk kunnen uitbreiden. Wat ik ook erg leerzaam vond was de kennis die ik heb opgedaan van andere studenten over coderen en AI.
 
+### Doelen tijdens Minor
+
+Voor mijn minor Smart Industry heb ik verschillende (leer)doelen opgesteld. Hieronder heb ik deze geformuleerd en beargumenteerd waarom deze voor mij belangrijk zijn.
+
+- Medestudenten helpen met mijn kennis over onderzoek doen en businessplannen. 
+Dit doel betreft wat ik te bieden heb aan andere studenten van de minor. Tijdens de minor werd gestimuleerd om elkaar te helpen. Dit komt omdat studenten vanuit allerlei verschillende richtingen deze minor volgen. Ik heb geprobeerd om mijn kennis te delen aan de hand van een PowerPoint over onderzoek doen. Deze is terug te vinden bij 'extra's' in het hoofdmenu.
+
+- Leren hoe ik smart industry kan toepassen in het bedrijfsleven
+
+
+
+
 ### SWOT
 
-Naast de journey heb ik ook een SWOT-analyse opgesteld. Deze bevat de volgende onderwerpen: Kansen, uitdagingen,
+Naast de journey heb ik ook een SWOT-analyse opgesteld. Deze bevat de volgende onderwerpen: Sterktes, kansen, zwaktes en bedreigingen
 
