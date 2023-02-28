@@ -1,3 +1,3 @@
 Welcome to the MSImika wiki!
 
-https://github.com/Mikakaak/MSImika/blob/main/welkom.jpg
+<img src="https://github.com/Mikakaak/MSImika/blob/main/welkom.jpg" alt="drawing" width="320" height="240" />
