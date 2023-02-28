@@ -9,6 +9,10 @@ Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn
 
 Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten. 
 
+https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg
+
+<img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="400" height="300" />
+
 ## Hoofd- en deelvragen
 
 1. Wat is een AI chatbot?
