@@ -7,9 +7,7 @@
 
 Bij Smart start heb ik een onderzoek uitgevoerd. Ik heb getwijfeld over wat mijn onderwerp zou worden. Uiteindelijk leek mij het interessant om deze over de toekomst van artificial intelligence te doen. Ik heb hiervoor gekozen, omdat tijdens de minor Smart Industry de mogelijkheden van artificial intelligence aan bod zijn gekomen. Daarnaast ontdekken ook steeds meer jongeren de mogenlijkheden. Zo gingen onlangs Tiktok's viraal waarin werd uitgelegd hoe chatbots, die gebruik maken van artificial intelligence, kunnen worden ingezet om werkstukken of huiswerk te maken. Dit leidde tot zoveel internetverkeer naar chatbots zoals ChatGPT dat deze niet meer bereikbaar waren voor nieuwe gebruikers. Deze ontwikkelingen hebben zelfs geleidt tot Kamervragen aan de onderwijsminister Dennis Wiersma (Vosabb, 2023). 
 
-Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten. 
-
-https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg
+Daarom wil ik mijn Smart Start onderzoek doen naar de invloed van artificial intelligence chatbots op het onderwijs. Ik heb hiervoor de onderzoeksvraag gekozen: "Wat zijn de gevolgen van de steeds populaider wordende artificial intelligence chatbots op het onderwijs van jongeren?". Hiermee wil ik beantwoorden wat de toekomst van deze chatbots kan gaan betekenen voor het onderwijs en studenten. Wanneer wordt gekeken naar het het Smart Indsutry wiel dan valt dit onder digitalisatie. AI kan voor meerdere vakgebieden gebruikt orden, maar deze case zal alleen betrekking hebben op het 'slimmer' werken in het onderwijs. 
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/smart_industry_items_6.jpg" alt="drawing" width="400" height="300" />
 
