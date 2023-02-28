@@ -90,6 +90,8 @@ De kans dat AI chatbots op den duur onderdeel gaan uitmaken van het onderwijs is
 ## Businesscase AI in onderwijs 
 Ondanks dat deze nieuwe ontwikkelingen en oplossingen nog in de kinderschoenen staan, kan al wel gekeken worden naar mogelijke businesscases. Dit zal gedaan worden vanuit het perspectief van onderwijsinstellingen. Hiervoor is ook een model-canvas als voorbeeld ingevuld. In het voorbeeld wordt een case gebruikt waarin onderwijsinstellingen cursussen geven over het gebruikt van AI. Zoals in het onderzoek benoemd krijgen leerlingen nu
 
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Naamloze%20presentatie.jpg" alt="drawing" width="960" height="540" />
+
 ## Bronnenlijst 
 
 - Marketing.com
