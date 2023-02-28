@@ -35,10 +35,15 @@ Dit doel betreft wat ik te bieden heb aan andere studenten van de minor. Tijdens
 
 - Leren hoe ik smart industry kan toepassen in het bedrijfsleven
 
-Tijdens mijn minor wil ik ook graag kennis opdoen over hoe smart industry toe te passen op bedrijven. En dan specifiek op de maakindustrie zoals ook te vinden is in het smart industry wiel. Ik ben erg blij deze kennis op te hebben gedaan bij IOT Solutions in Doetinchem. 
+Tijdens mijn minor wil ik ook graag kennis opdoen over hoe smart industry toe te passen op bedrijven. En dan specifiek op de maakindustrie zoals ook te vinden is in het smart industry wiel. Ik ben erg blij deze kennis in de praktijk op te hebben gedaan bij IOT Solutions in Doetinchem. Naast de opdracht over een homepod die de elektriciteit reguleert, heb ik ook met andere oplossingen mogen meedenken. Bijvoorbeeld een koelcel die kouder wordt naarmate zonnepanelen meer opwekken en iets warmer wordt wanneer deze panelen minder leveren. Dit alles binnen een veiligeheids temparatuur waarbij het vlees goed houdbaar blijft.
+
+- Kennis opdoen over programmeren en hoe dit werkt
+
+Tijdens de 
 
 
 ### SWOT
 
-Naast de journey heb ik ook een SWOT-analyse opgesteld. Deze bevat de volgende onderwerpen: Sterktes, kansen, zwaktes en bedreigingen
+Naast de journey heb ik ook een SWOT-analyse opgesteld. Deze bevat de volgende onderwerpen: Sterktes, kansen, zwaktes en bedreigingen. Deze SWOT-analyse wil ik op mijzelf betrekken als reflectie. Hiermee maak ik mijzelf bewust van mijn sterktes en zwaktes om hieraan te werken.
+
 
