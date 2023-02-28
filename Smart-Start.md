@@ -87,7 +87,7 @@ Door het toenemende gebruik van AI chatbots komt het schoolwerk in gedrang. Gevo
 
 De kans dat AI chatbots op den duur onderdeel gaan uitmaken van het onderwijs is groot. Dit wordt ook beaamd door docenten die aan geven deze technologische ontwikkeling niet tegengehouden kan worden. Onderwijsinstellingen doen nu al volop onderzoek naar de mogelijkheden. Het is aan te nemen dat AI chatbots als tool zullen worden gebruikt in het onderwijs. Lessen zullen dan gaan over de manier hoe een AI chatbot te gebruiken en kritisch te kijken naar de informatie die deze genereerd. 
 
-## Businesscase AI in onderwijs 
+## Businesscase AI in het onderwijs 
 Ondanks dat deze nieuwe ontwikkelingen en oplossingen nog in de kinderschoenen staan, kan al wel gekeken worden naar mogelijke businesscases. Dit zal gedaan worden vanuit het perspectief van een cursusaanbieder. Hiervoor is ook een model-canvas als voorbeeld ingevuld. In het voorbeeld wordt een case gebruikt waarin onderwijsinstellingen of cursisten met een STAP-budget de doelgroep is. Zoals in de afbeelding weergegeven zullen deze cursussen in samenwerking met Microsoft worden ontwikkeld. Deze cursus zal gaan over het gebruik van AI chatbot 'ChatGPT'. In deze cursus leer je optimaal gebruik te maken van deze nieuwe technologie en leer je ook bronnen beoordelen waarvan de chatbot gebruik maakt. Naast Microsoft is ook het UWV een belangrijke partner aangezien zij de cursus moeten goedkeuren om cursisten te voorzien van het STAP-budget om deze cursus te volgen. 
 
 <img src="https://github.com/Mikakaak/MSImika/blob/main/Naamloze%20presentatie.jpg" alt="drawing" width="960" height="540" />
