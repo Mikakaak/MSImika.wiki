@@ -46,4 +46,7 @@ Tijdens de Smart connection heb ik erg veel geleerd over html, tekstopbouw en ho
 
 Naast de journey heb ik ook een SWOT-analyse opgesteld. Deze bevat de volgende onderwerpen: Sterktes, kansen, zwaktes en bedreigingen. Deze SWOT-analyse wil ik op mijzelf betrekken als reflectie. Hiermee maak ik mijzelf bewust van mijn sterktes en zwaktes om hieraan te werken.
 
+https://github.com/Mikakaak/MSImika/blob/main/Voorbeeld%20van%20SWOT-analyse.jpeg
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Voorbeeld%20van%20SWOT-analyse.jpeg" alt="drawing" width="664" height="166" />
+
 
