@@ -37,9 +37,9 @@ Dit doel betreft wat ik te bieden heb aan andere studenten van de minor. Tijdens
 
 Tijdens mijn minor wil ik ook graag kennis opdoen over hoe smart industry toe te passen op bedrijven. En dan specifiek op de maakindustrie zoals ook te vinden is in het smart industry wiel. Ik ben erg blij deze kennis in de praktijk op te hebben gedaan bij IOT Solutions in Doetinchem. Naast de opdracht over een homepod die de elektriciteit reguleert, heb ik ook met andere oplossingen mogen meedenken. Bijvoorbeeld een koelcel die kouder wordt naarmate zonnepanelen meer opwekken en iets warmer wordt wanneer deze panelen minder leveren. Dit alles binnen een veiligeheids temparatuur waarbij het vlees goed houdbaar blijft.
 
-- Kennis opdoen over programmeren en hoe dit werkt
+- Leren hoe te programmeren
 
-Tijdens de 
+Tijdens de Smart connection heb ik erg veel geleerd over html, tekstopbouw en hoe computers programmeertaal lezen. Ik vond dit erg lastig maar ook erg moeilijk. Uiteindelijk heb ik er wel veel van opgestoken.
 
 
 ### SWOT
