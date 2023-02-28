@@ -87,6 +87,9 @@ Door het toenemende gebruik van AI chatbots komt het schoolwerk in gedrang. Gevo
 
 De kans dat AI chatbots op den duur onderdeel gaan uitmaken van het onderwijs is groot. Dit wordt ook beaamd door docenten die aan geven deze technologische ontwikkeling niet tegengehouden kan worden. Onderwijsinstellingen doen nu al volop onderzoek naar de mogelijkheden. Het is aan te nemen dat AI chatbots als tool zullen worden gebruikt in het onderwijs. Lessen zullen dan gaan over de manier hoe een AI chatbot te gebruiken en kritisch te kijken naar de informatie die deze genereerd. 
 
+## Businesscase AI in onderwijs 
+Ondanks dat deze nieuwe ontwikkelingen en oplossingen nog in de kinderschoenen staan, kan al wel gekeken worden naar mogelijke businesscases. Dit zal gedaan worden vanuit het perspectief van onderwijsinstellingen. Hiervoor is ook een model-canvas als voorbeeld ingevuld.
+
 ## Bronnenlijst 
 
 - Marketing.com
