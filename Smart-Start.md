@@ -90,7 +90,7 @@ De kans dat AI chatbots op den duur onderdeel gaan uitmaken van het onderwijs is
 ## Businesscase AI in het onderwijs 
 Ondanks dat deze nieuwe ontwikkelingen en oplossingen nog in de kinderschoenen staan, kan al wel gekeken worden naar mogelijke businesscases. Dit zal gedaan worden vanuit het perspectief van een cursusaanbieder. Hiervoor is ook een model-canvas als voorbeeld ingevuld. In het voorbeeld wordt een case gebruikt waarin onderwijsinstellingen of cursisten met een STAP-budget de doelgroep is. Zoals in de afbeelding weergegeven zullen deze cursussen in samenwerking met Microsoft worden ontwikkeld. Deze cursus zal gaan over het gebruik van AI chatbot 'ChatGPT'. In deze cursus leer je optimaal gebruik te maken van deze nieuwe technologie en leer je ook bronnen beoordelen waarvan de chatbot gebruik maakt. Naast Microsoft is ook het UWV een belangrijke partner aangezien zij de cursus moeten goedkeuren om cursisten te voorzien van het STAP-budget om deze cursus te volgen. 
 
-<img src="https://github.com/Mikakaak/MSImika/blob/main/Naamloze%20presentatie.jpg" alt="drawing" width="960" height="540" />
+<img src="https://github.com/Mikakaak/MSImika/blob/main/Business%20Model%20Canvas.jpeg" alt="drawing" width="960" height="540" />
 
 ## Communicatie
 In het hoofdstuk communicatie wil ik inzoomen op hoe de doelgroep te bereiken die in het lean canvas is weergegeven. Dit is namenlijk de STAP-subsidie gebruikers die meer willen leren over het gebruik van AI chatbots. Daarnaast is ook gekozen voor een doelgroep onderwijsinstellingen zoals HBO of WO instellingen die de cursus kunnen opnemen als minor.  
