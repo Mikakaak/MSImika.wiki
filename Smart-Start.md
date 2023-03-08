@@ -96,8 +96,10 @@ Ondanks dat deze nieuwe ontwikkelingen en oplossingen nog in de kinderschoenen s
 In het hoofdstuk communicatie wil ik inzoomen op hoe de doelgroep te bereiken die in het lean canvas is weergegeven. Dit is namenlijk de STAP-subsidie gebruikers die meer willen leren over het gebruik van AI chatbots. Daarnaast is ook gekozen voor een doelgroep onderwijsinstellingen zoals HBO of WO instellingen die de cursus kunnen opnemen als minor.  
 
 - cursisten met een stapbudget
+Cursisten met een stapbudget kunnen benaderd worden aan de hand van Instagram en Google Advertising. Het is daarbij belangrijk te vermelden dat de cursus goedgekeurd is door het UWV voor het stapbudget. 
 
 - Onderwijsinstellingen 
+Voor onderwijsinstellingen is het belangrijk te connectie te leggen wat de cursus voor een meerwaarde biedt voor een loopbaan. Hierbij kan ook vermeldt worden dan de wereld van AI in een stroomversnelling zit en daarom een aantrekkelijke keuze is voor een minor. Om deze onderwijsinstellingen kunne deze worden benaderd door deel te nemen aan gastcolleges met het onderwerp AI of door het belang kenbaar te maken bij netwerkborrels die georganiseerd worden door deze onderwijsinstellingen.
 
 ## Bronnenlijst 
 
